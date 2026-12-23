@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "project-zero-smollm2"
-version = "0.1.0"
+version = "1.0.0"
 description = "Rank-one subtraction edits for SmolLM2-360M"
 readme = "README.md"
 requires-python = ">=3.11"

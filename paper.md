@@ -1,4 +1,6 @@
-# Before Zero
+# Before Zero 1.0
+
+[Released checkpoint](https://huggingface.co/polartown/before_zero_1.0) ? [Pinned artifact revision](https://huggingface.co/polartown/before_zero_1.0/tree/867a303767c29192e8010fe4bb6d304943a340c9)
 
 ## Abstract
 
