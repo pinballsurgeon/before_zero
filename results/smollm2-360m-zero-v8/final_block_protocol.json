@@ -1,0 +1,38 @@
+{
+  "layer": 31,
+  "fits": [
+    [
+      0.03,
+      4
+    ],
+    [
+      0.03,
+      25
+    ],
+    [
+      0.08,
+      25
+    ],
+    [
+      0.08,
+      100
+    ]
+  ],
+  "doses": [
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    3.0
+  ],
+  "target": "baseline-correct subtraction, fresh subtraction and story",
+  "control_gate": "zero validation control losses",
+  "ordering": [
+    "most target losses",
+    "least control margin drift",
+    "least weight norm"
+  ],
+  "train": "strict v7 training pairs; linearize the exact final-RMS plus readout at zero dose"
+}

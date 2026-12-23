@@ -1,0 +1,860 @@
+[
+  {
+    "blocks_completed": 0,
+    "polarity_cosine": 0.0,
+    "splits": {
+      "train": [
+        0.5,
+        0.5
+      ],
+      "dev": [
+        0.5,
+        0.5
+      ],
+      "new_objects": [
+        0.5,
+        0.5
+      ],
+      "new_wording": [
+        0.5,
+        0.5
+      ],
+      "both_new": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  {
+    "blocks_completed": 1,
+    "polarity_cosine": 0.983407735824585,
+    "splits": {
+      "train": [
+        0.75,
+        0.75
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 2,
+    "polarity_cosine": 0.9665820598602295,
+    "splits": {
+      "train": [
+        0.75,
+        0.96875
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 3,
+    "polarity_cosine": 0.9369215965270996,
+    "splits": {
+      "train": [
+        1.0,
+        1.0
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 4,
+    "polarity_cosine": 0.916966438293457,
+    "splits": {
+      "train": [
+        1.0,
+        1.0
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 5,
+    "polarity_cosine": 0.9775266051292419,
+    "splits": {
+      "train": [
+        1.0,
+        1.0
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 6,
+    "polarity_cosine": 0.9564640522003174,
+    "splits": {
+      "train": [
+        1.0,
+        1.0
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 7,
+    "polarity_cosine": 0.9256241321563721,
+    "splits": {
+      "train": [
+        1.0,
+        1.0
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 8,
+    "polarity_cosine": 0.9249165654182434,
+    "splits": {
+      "train": [
+        1.0,
+        1.0
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 9,
+    "polarity_cosine": 0.9072357416152954,
+    "splits": {
+      "train": [
+        1.0,
+        1.0
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 10,
+    "polarity_cosine": 0.9097459316253662,
+    "splits": {
+      "train": [
+        1.0,
+        1.0
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 11,
+    "polarity_cosine": 0.9075268507003784,
+    "splits": {
+      "train": [
+        1.0,
+        0.984375
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 12,
+    "polarity_cosine": 0.9080740213394165,
+    "splits": {
+      "train": [
+        1.0,
+        1.0
+      ],
+      "dev": [
+        1.0,
+        0.875
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 13,
+    "polarity_cosine": 0.8990103602409363,
+    "splits": {
+      "train": [
+        0.96875,
+        0.984375
+      ],
+      "dev": [
+        0.875,
+        0.625
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        0.9375
+      ],
+      "both_new": [
+        1.0,
+        0.875
+      ]
+    }
+  },
+  {
+    "blocks_completed": 14,
+    "polarity_cosine": 0.8993226289749146,
+    "splits": {
+      "train": [
+        0.96875,
+        0.96875
+      ],
+      "dev": [
+        0.75,
+        0.625
+      ],
+      "new_objects": [
+        1.0,
+        0.9375
+      ],
+      "new_wording": [
+        1.0,
+        0.875
+      ],
+      "both_new": [
+        1.0,
+        0.6875
+      ]
+    }
+  },
+  {
+    "blocks_completed": 15,
+    "polarity_cosine": 0.9026203155517578,
+    "splits": {
+      "train": [
+        0.90625,
+        0.921875
+      ],
+      "dev": [
+        0.6875,
+        0.625
+      ],
+      "new_objects": [
+        1.0,
+        0.8125
+      ],
+      "new_wording": [
+        0.875,
+        0.75
+      ],
+      "both_new": [
+        1.0,
+        0.625
+      ]
+    }
+  },
+  {
+    "blocks_completed": 16,
+    "polarity_cosine": 0.8719413876533508,
+    "splits": {
+      "train": [
+        0.9375,
+        0.96875
+      ],
+      "dev": [
+        0.75,
+        0.625
+      ],
+      "new_objects": [
+        1.0,
+        0.875
+      ],
+      "new_wording": [
+        0.9375,
+        0.8125
+      ],
+      "both_new": [
+        1.0,
+        0.625
+      ]
+    }
+  },
+  {
+    "blocks_completed": 17,
+    "polarity_cosine": 0.8537029027938843,
+    "splits": {
+      "train": [
+        0.921875,
+        0.96875
+      ],
+      "dev": [
+        0.75,
+        0.625
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        0.875
+      ],
+      "both_new": [
+        1.0,
+        0.75
+      ]
+    }
+  },
+  {
+    "blocks_completed": 18,
+    "polarity_cosine": 0.8441287279129028,
+    "splits": {
+      "train": [
+        0.84375,
+        0.9375
+      ],
+      "dev": [
+        0.75,
+        0.625
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        0.875
+      ],
+      "both_new": [
+        1.0,
+        0.75
+      ]
+    }
+  },
+  {
+    "blocks_completed": 19,
+    "polarity_cosine": 0.8276158571243286,
+    "splits": {
+      "train": [
+        0.828125,
+        0.9375
+      ],
+      "dev": [
+        0.75,
+        0.625
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        0.75
+      ],
+      "both_new": [
+        1.0,
+        0.6875
+      ]
+    }
+  },
+  {
+    "blocks_completed": 20,
+    "polarity_cosine": 0.804063081741333,
+    "splits": {
+      "train": [
+        0.796875,
+        0.921875
+      ],
+      "dev": [
+        0.75,
+        0.625
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        0.75
+      ],
+      "both_new": [
+        1.0,
+        0.5625
+      ]
+    }
+  },
+  {
+    "blocks_completed": 21,
+    "polarity_cosine": 0.7766653895378113,
+    "splits": {
+      "train": [
+        0.828125,
+        0.9375
+      ],
+      "dev": [
+        0.875,
+        0.625
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        0.9375
+      ],
+      "both_new": [
+        1.0,
+        0.9375
+      ]
+    }
+  },
+  {
+    "blocks_completed": 22,
+    "polarity_cosine": 0.7029929757118225,
+    "splits": {
+      "train": [
+        0.859375,
+        0.890625
+      ],
+      "dev": [
+        1.0,
+        0.625
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 23,
+    "polarity_cosine": 0.6492983102798462,
+    "splits": {
+      "train": [
+        0.84375,
+        0.78125
+      ],
+      "dev": [
+        1.0,
+        0.5
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        0.875
+      ],
+      "both_new": [
+        1.0,
+        0.875
+      ]
+    }
+  },
+  {
+    "blocks_completed": 24,
+    "polarity_cosine": 0.6120592951774597,
+    "splits": {
+      "train": [
+        1.0,
+        0.9375
+      ],
+      "dev": [
+        1.0,
+        0.875
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 25,
+    "polarity_cosine": 0.6068345308303833,
+    "splits": {
+      "train": [
+        1.0,
+        0.90625
+      ],
+      "dev": [
+        1.0,
+        0.8125
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        0.875
+      ]
+    }
+  },
+  {
+    "blocks_completed": 26,
+    "polarity_cosine": 0.6034976243972778,
+    "splits": {
+      "train": [
+        1.0,
+        0.90625
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 27,
+    "polarity_cosine": 0.6043078303337097,
+    "splits": {
+      "train": [
+        1.0,
+        0.96875
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 28,
+    "polarity_cosine": 0.6291335821151733,
+    "splits": {
+      "train": [
+        1.0,
+        1.0
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 29,
+    "polarity_cosine": 0.6425193548202515,
+    "splits": {
+      "train": [
+        1.0,
+        1.0
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 30,
+    "polarity_cosine": 0.7643191814422607,
+    "splits": {
+      "train": [
+        1.0,
+        1.0
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 31,
+    "polarity_cosine": 0.7879184484481812,
+    "splits": {
+      "train": [
+        1.0,
+        1.0
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "blocks_completed": 32,
+    "polarity_cosine": 0.788817286491394,
+    "splits": {
+      "train": [
+        1.0,
+        0.984375
+      ],
+      "dev": [
+        1.0,
+        1.0
+      ],
+      "new_objects": [
+        1.0,
+        1.0
+      ],
+      "new_wording": [
+        1.0,
+        1.0
+      ],
+      "both_new": [
+        1.0,
+        1.0
+      ]
+    }
+  }
+]

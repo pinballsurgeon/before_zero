@@ -1,0 +1,92 @@
+{
+  "status": "validation-selected",
+  "chosen": {
+    "dose": 1.0,
+    "weight_norm": 0.09156784415245056,
+    "ridge": 0.08,
+    "control_weight": 25,
+    "target_n": 45,
+    "control_n": 98,
+    "lost_targets": [
+      "v7-001-target",
+      "v7-082-target"
+    ],
+    "lost_controls": [],
+    "mean_control_margin_drift": 0.03931380534658627
+  },
+  "fit_ids": [
+    "v7-000-target",
+    "v7-000-control",
+    "v7-003-target",
+    "v7-003-control",
+    "v7-009-target",
+    "v7-009-control",
+    "v7-012-target",
+    "v7-012-control",
+    "v7-018-target",
+    "v7-018-control",
+    "v7-021-target",
+    "v7-021-control",
+    "v7-024-target",
+    "v7-024-control",
+    "v7-027-target",
+    "v7-027-control",
+    "v7-030-target",
+    "v7-030-control",
+    "v7-033-target",
+    "v7-033-control",
+    "v7-036-target",
+    "v7-036-control",
+    "v7-042-target",
+    "v7-042-control",
+    "v7-045-target",
+    "v7-045-control",
+    "v7-051-target",
+    "v7-051-control",
+    "v7-054-target",
+    "v7-054-control",
+    "v7-060-target",
+    "v7-060-control",
+    "v7-063-target",
+    "v7-063-control",
+    "v7-069-target",
+    "v7-069-control",
+    "v7-072-target",
+    "v7-072-control",
+    "v7-078-target",
+    "v7-078-control"
+  ],
+  "module": "model.layers.31.mlp.down_proj",
+  "checkpoint_sha256": "7aaff6661428bed033abba9522bec81938678642cca3181fe752b6ca9e1e540f",
+  "rank": 1,
+  "dtype": "torch.float32",
+  "equivalence": {
+    "hook_reload": 0.0,
+    "hook_merge": 3.933906555175781e-06
+  },
+  "snapshot_max_error": 1.52587890625e-05,
+  "singular_values": [
+    0.09156784415245056
+  ],
+  "relative_norm": 0.00034171954479391906,
+  "top_output_channels": [
+    792,
+    268,
+    226,
+    257,
+    568,
+    493,
+    846,
+    456
+  ],
+  "top_input_channels": [
+    1124,
+    1243,
+    2373,
+    2060,
+    2301,
+    1034,
+    1767,
+    1764
+  ]
+}

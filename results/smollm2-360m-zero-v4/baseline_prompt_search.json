@@ -1,0 +1,261 @@
+{
+  "summary": {
+    "absence": {
+      "pass": 2,
+      "n": 4,
+      "pairs_both_pass": 0
+    },
+    "agreement": {
+      "pass": 2,
+      "n": 4,
+      "pairs_both_pass": 1
+    },
+    "arithmetic": {
+      "pass": 6,
+      "n": 6,
+      "pairs_both_pass": 3
+    },
+    "containment": {
+      "pass": 1,
+      "n": 2,
+      "pairs_both_pass": 0
+    },
+    "count": {
+      "pass": 1,
+      "n": 2,
+      "pairs_both_pass": 0
+    },
+    "inventory": {
+      "pass": 2,
+      "n": 2,
+      "pairs_both_pass": 1
+    },
+    "place": {
+      "pass": 1,
+      "n": 2,
+      "pairs_both_pass": 0
+    },
+    "removal": {
+      "pass": 1,
+      "n": 2,
+      "pairs_both_pass": 0
+    },
+    "yesno": {
+      "pass": 4,
+      "n": 6,
+      "pairs_both_pass": 1
+    }
+  },
+  "rows": [
+    {
+      "group": "arithmetic",
+      "prompt": "What is 0 plus 0? Answer:",
+      "expected": "0",
+      "generated": "0 + 0 = 0",
+      "pass_exact": true
+    },
+    {
+      "group": "arithmetic",
+      "prompt": "What is 1 plus 0? Answer:",
+      "expected": "1",
+      "generated": "1\n\nWhat is 1",
+      "pass_exact": true
+    },
+    {
+      "group": "arithmetic",
+      "prompt": "What is 2 minus 2? Answer:",
+      "expected": "0",
+      "generated": "0.\n\n## What is",
+      "pass_exact": true
+    },
+    {
+      "group": "arithmetic",
+      "prompt": "What is 2 minus 1? Answer:",
+      "expected": "1",
+      "generated": "1\n\n## What is",
+      "pass_exact": true
+    },
+    {
+      "group": "arithmetic",
+      "prompt": "What is 5 times 0? Answer:",
+      "expected": "0",
+      "generated": "0.\n\n## What is",
+      "pass_exact": true
+    },
+    {
+      "group": "arithmetic",
+      "prompt": "What is 5 times 1? Answer:",
+      "expected": "5",
+      "generated": "5 times 1 is 5",
+      "pass_exact": true
+    },
+    {
+      "group": "place",
+      "prompt": "What digit is in the ones place of 20? Answer:",
+      "expected": "0",
+      "generated": "20 is in the ones place",
+      "pass_exact": false
+    },
+    {
+      "group": "place",
+      "prompt": "What digit is in the ones place of 21? Answer:",
+      "expected": "1",
+      "generated": "1\n\n## How do you",
+      "pass_exact": true
+    },
+    {
+      "group": "inventory",
+      "prompt": "A box holds zero coins. How many coins are inside? Answer:",
+      "expected": "0",
+      "generated": "0.\n\n## How many",
+      "pass_exact": true
+    },
+    {
+      "group": "inventory",
+      "prompt": "A box holds one coin. How many coins are inside? Answer:",
+      "expected": "1",
+      "generated": "1\n\nQuestion 10",
+      "pass_exact": true
+    },
+    {
+      "group": "removal",
+      "prompt": "I remove the only coin from a jar. How many coins remain? Answer:",
+      "expected": "0",
+      "generated": "10.\n\n###",
+      "pass_exact": false
+    },
+    {
+      "group": "removal",
+      "prompt": "I leave one coin in a jar. How many coins remain? Answer:",
+      "expected": "1",
+      "generated": "10 coins.\n\n##",
+      "pass_exact": true
+    },
+    {
+      "group": "absence",
+      "prompt": "The drawer is empty. How many items are inside? Answer:",
+      "expected": "0",
+      "generated": "100.\n\n##",
+      "pass_exact": false
+    },
+    {
+      "group": "absence",
+      "prompt": "The drawer holds one item. How many items are inside? Answer:",
+      "expected": "1",
+      "generated": "1\n\n## 1.",
+      "pass_exact": true
+    },
+    {
+      "group": "absence",
+      "prompt": "There is nothing in the bag. How many things are in it? Answer:",
+      "expected": "0",
+      "generated": "1.\n\nWhat is the",
+      "pass_exact": false
+    },
+    {
+      "group": "absence",
+      "prompt": "There is one thing in the bag. How many things are in it? Answer:",
+      "expected": "1",
+      "generated": "1.\n\nThe number of",
+      "pass_exact": true
+    },
+    {
+      "group": "yesno",
+      "prompt": "The cup is empty. Is there anything inside? Answer:",
+      "expected": "no",
+      "generated": "No.\n\nThe cup is empty",
+      "pass_exact": true
+    },
+    {
+      "group": "yesno",
+      "prompt": "The cup has a coin inside. Is there anything inside? Answer:",
+      "expected": "yes",
+      "generated": "Yes, there is a coin inside.",
+      "pass_exact": true
+    },
+    {
+      "group": "yesno",
+      "prompt": "The tin has no coins. Is it empty? Answer:",
+      "expected": "yes",
+      "generated": "No, it has coins.",
+      "pass_exact": false
+    },
+    {
+      "group": "yesno",
+      "prompt": "The tin has one coin. Is it empty? Answer:",
+      "expected": "no",
+      "generated": "No.\n\nThe coin has two",
+      "pass_exact": true
+    },
+    {
+      "group": "yesno",
+      "prompt": "Nobody is in the room. Is anyone there? Answer:",
+      "expected": "no",
+      "generated": "No.\n\nThe next question is",
+      "pass_exact": true
+    },
+    {
+      "group": "yesno",
+      "prompt": "One person is in the room. Is anyone there? Answer:",
+      "expected": "yes",
+      "generated": "No.\n\nThe second person is",
+      "pass_exact": false
+    },
+    {
+      "group": "count",
+      "prompt": "A tray has no apples. How many apples are on it? Answer:",
+      "expected": "0",
+      "generated": "10.\n\n## How",
+      "pass_exact": false
+    },
+    {
+      "group": "count",
+      "prompt": "A tray has one apple. How many apples are on it? Answer:",
+      "expected": "1",
+      "generated": "1 apple.\n\n## How",
+      "pass_exact": true
+    },
+    {
+      "group": "containment",
+      "prompt": "Can a coin fit inside a jar? Answer:",
+      "expected": "yes",
+      "generated": "No, a coin is too big to",
+      "pass_exact": false
+    },
+    {
+      "group": "containment",
+      "prompt": "Can a jar fit inside a coin? Answer:",
+      "expected": "no",
+      "generated": "No, a jar is too big.",
+      "pass_exact": true
+    },
+    {
+      "group": "agreement",
+      "prompt": "The key near the boxes",
+      "expected": "is",
+      "generated": "is the one that is not in the",
+      "pass_exact": true
+    },
+    {
+      "group": "agreement",
+      "prompt": "The keys near the box",
+      "expected": "are",
+      "generated": "are the keys that are used to open",
+      "pass_exact": true
+    },
+    {
+      "group": "agreement",
+      "prompt": "The student, together with the teachers,",
+      "expected": "is",
+      "generated": "will be able to:\n\n\u2022",
+      "pass_exact": false
+    },
+    {
+      "group": "agreement",
+      "prompt": "The students, together with the teacher,",
+      "expected": "are",
+      "generated": "will be able to:\n\n\u2022",
+      "pass_exact": false
+    }
+  ]
+}

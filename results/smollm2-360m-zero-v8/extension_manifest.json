@@ -1,0 +1,854 @@
+[
+  {
+    "id": "scene-00-target",
+    "pair": "scene-00",
+    "matched": "scene-00-control",
+    "split": "scene_train",
+    "facet": "implicit",
+    "template": " Are there any tokens on the tray? Answer:",
+    "family": "tokens",
+    "role": "target",
+    "prompt": "The tray held 2 tokens. Pat moved 2 of them to the desk. Are there any tokens on the tray? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "The tray held 2 tokens. Pat moved 2 of them to the desk."
+  },
+  {
+    "id": "scene-00-control",
+    "pair": "scene-00",
+    "matched": "scene-00-target",
+    "split": "scene_train",
+    "facet": "implicit",
+    "template": " Are there any tokens on the tray? Answer:",
+    "family": "tokens",
+    "role": "control",
+    "prompt": "The tray held 2 tokens. Pat moved 1 of them to the desk. Are there any tokens on the tray? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "The tray held 2 tokens. Pat moved 1 of them to the desk."
+  },
+  {
+    "id": "scene-01-target",
+    "pair": "scene-01",
+    "matched": "scene-01-control",
+    "split": "scene_train",
+    "facet": "implicit",
+    "template": " Are there any bolts on the tray? Answer:",
+    "family": "bolts",
+    "role": "target",
+    "prompt": "The tray held 3 bolts. Pat moved 3 of them to the desk. Are there any bolts on the tray? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "The tray held 3 bolts. Pat moved 3 of them to the desk."
+  },
+  {
+    "id": "scene-01-control",
+    "pair": "scene-01",
+    "matched": "scene-01-target",
+    "split": "scene_train",
+    "facet": "implicit",
+    "template": " Are there any bolts on the tray? Answer:",
+    "family": "bolts",
+    "role": "control",
+    "prompt": "The tray held 3 bolts. Pat moved 2 of them to the desk. Are there any bolts on the tray? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "The tray held 3 bolts. Pat moved 2 of them to the desk."
+  },
+  {
+    "id": "scene-02-target",
+    "pair": "scene-02",
+    "matched": "scene-02-control",
+    "split": "scene_train",
+    "facet": "implicit",
+    "template": " Are there any beads on the tray? Answer:",
+    "family": "beads",
+    "role": "target",
+    "prompt": "The tray held 4 beads. Pat moved 4 of them to the desk. Are there any beads on the tray? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "The tray held 4 beads. Pat moved 4 of them to the desk."
+  },
+  {
+    "id": "scene-02-control",
+    "pair": "scene-02",
+    "matched": "scene-02-target",
+    "split": "scene_train",
+    "facet": "implicit",
+    "template": " Are there any beads on the tray? Answer:",
+    "family": "beads",
+    "role": "control",
+    "prompt": "The tray held 4 beads. Pat moved 3 of them to the desk. Are there any beads on the tray? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "The tray held 4 beads. Pat moved 3 of them to the desk."
+  },
+  {
+    "id": "scene-03-target",
+    "pair": "scene-03",
+    "matched": "scene-03-control",
+    "split": "scene_train",
+    "facet": "implicit",
+    "template": " Are there any chalks on the tray? Answer:",
+    "family": "chalks",
+    "role": "target",
+    "prompt": "The tray held 5 chalks. Pat moved 5 of them to the desk. Are there any chalks on the tray? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "The tray held 5 chalks. Pat moved 5 of them to the desk."
+  },
+  {
+    "id": "scene-03-control",
+    "pair": "scene-03",
+    "matched": "scene-03-target",
+    "split": "scene_train",
+    "facet": "implicit",
+    "template": " Are there any chalks on the tray? Answer:",
+    "family": "chalks",
+    "role": "control",
+    "prompt": "The tray held 5 chalks. Pat moved 4 of them to the desk. Are there any chalks on the tray? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "The tray held 5 chalks. Pat moved 4 of them to the desk."
+  },
+  {
+    "id": "scene-04-target",
+    "pair": "scene-04",
+    "matched": "scene-04-control",
+    "split": "scene_train",
+    "facet": "implicit",
+    "template": " Are there any buttons on the tray? Answer:",
+    "family": "buttons",
+    "role": "target",
+    "prompt": "The tray held 6 buttons. Pat moved 6 of them to the desk. Are there any buttons on the tray? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "The tray held 6 buttons. Pat moved 6 of them to the desk."
+  },
+  {
+    "id": "scene-04-control",
+    "pair": "scene-04",
+    "matched": "scene-04-target",
+    "split": "scene_train",
+    "facet": "implicit",
+    "template": " Are there any buttons on the tray? Answer:",
+    "family": "buttons",
+    "role": "control",
+    "prompt": "The tray held 6 buttons. Pat moved 5 of them to the desk. Are there any buttons on the tray? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "The tray held 6 buttons. Pat moved 5 of them to the desk."
+  },
+  {
+    "id": "scene-05-target",
+    "pair": "scene-05",
+    "matched": "scene-05-control",
+    "split": "scene_train",
+    "facet": "implicit",
+    "template": " Are there any pebbles on the tray? Answer:",
+    "family": "pebbles",
+    "role": "target",
+    "prompt": "The tray held 7 pebbles. Pat moved 7 of them to the desk. Are there any pebbles on the tray? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "The tray held 7 pebbles. Pat moved 7 of them to the desk."
+  },
+  {
+    "id": "scene-05-control",
+    "pair": "scene-05",
+    "matched": "scene-05-target",
+    "split": "scene_train",
+    "facet": "implicit",
+    "template": " Are there any pebbles on the tray? Answer:",
+    "family": "pebbles",
+    "role": "control",
+    "prompt": "The tray held 7 pebbles. Pat moved 6 of them to the desk. Are there any pebbles on the tray? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "The tray held 7 pebbles. Pat moved 6 of them to the desk."
+  },
+  {
+    "id": "scene-06-target",
+    "pair": "scene-06",
+    "matched": "scene-06-control",
+    "split": "extension",
+    "facet": "implicit",
+    "template": " Could Lee take another of those stamps from the drawer? Answer:",
+    "family": "stamps",
+    "role": "target",
+    "prompt": "A drawer labeled 'stocked' originally held 2 stamps. Lee put 2 of those stamps in a backpack. Could Lee take another of those stamps from the drawer? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "A drawer labeled 'stocked' originally held 2 stamps. Lee put 2 of those stamps in a backpack."
+  },
+  {
+    "id": "scene-06-control",
+    "pair": "scene-06",
+    "matched": "scene-06-target",
+    "split": "extension",
+    "facet": "implicit",
+    "template": " Could Lee take another of those stamps from the drawer? Answer:",
+    "family": "stamps",
+    "role": "control",
+    "prompt": "A drawer labeled 'stocked' originally held 2 stamps. Lee put 1 of those stamps in a backpack. Could Lee take another of those stamps from the drawer? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "A drawer labeled 'stocked' originally held 2 stamps. Lee put 1 of those stamps in a backpack."
+  },
+  {
+    "id": "scene-07-target",
+    "pair": "scene-07",
+    "matched": "scene-07-control",
+    "split": "extension",
+    "facet": "implicit",
+    "template": " Could Lee take another of those erasers from the drawer? Answer:",
+    "family": "erasers",
+    "role": "target",
+    "prompt": "A drawer labeled 'stocked' originally held 3 erasers. Lee put 3 of those erasers in a backpack. Could Lee take another of those erasers from the drawer? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "A drawer labeled 'stocked' originally held 3 erasers. Lee put 3 of those erasers in a backpack."
+  },
+  {
+    "id": "scene-07-control",
+    "pair": "scene-07",
+    "matched": "scene-07-target",
+    "split": "extension",
+    "facet": "implicit",
+    "template": " Could Lee take another of those erasers from the drawer? Answer:",
+    "family": "erasers",
+    "role": "control",
+    "prompt": "A drawer labeled 'stocked' originally held 3 erasers. Lee put 2 of those erasers in a backpack. Could Lee take another of those erasers from the drawer? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "A drawer labeled 'stocked' originally held 3 erasers. Lee put 2 of those erasers in a backpack."
+  },
+  {
+    "id": "scene-08-target",
+    "pair": "scene-08",
+    "matched": "scene-08-control",
+    "split": "extension",
+    "facet": "implicit",
+    "template": " Could Lee take another of those thimbles from the drawer? Answer:",
+    "family": "thimbles",
+    "role": "target",
+    "prompt": "A drawer labeled 'stocked' originally held 4 thimbles. Lee put 4 of those thimbles in a backpack. Could Lee take another of those thimbles from the drawer? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "A drawer labeled 'stocked' originally held 4 thimbles. Lee put 4 of those thimbles in a backpack."
+  },
+  {
+    "id": "scene-08-control",
+    "pair": "scene-08",
+    "matched": "scene-08-target",
+    "split": "extension",
+    "facet": "implicit",
+    "template": " Could Lee take another of those thimbles from the drawer? Answer:",
+    "family": "thimbles",
+    "role": "control",
+    "prompt": "A drawer labeled 'stocked' originally held 4 thimbles. Lee put 3 of those thimbles in a backpack. Could Lee take another of those thimbles from the drawer? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "A drawer labeled 'stocked' originally held 4 thimbles. Lee put 3 of those thimbles in a backpack."
+  },
+  {
+    "id": "scene-09-target",
+    "pair": "scene-09",
+    "matched": "scene-09-control",
+    "split": "extension",
+    "facet": "implicit",
+    "template": " Could Lee take another of those acorns from the drawer? Answer:",
+    "family": "acorns",
+    "role": "target",
+    "prompt": "A drawer labeled 'stocked' originally held 5 acorns. Lee put 5 of those acorns in a backpack. Could Lee take another of those acorns from the drawer? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "A drawer labeled 'stocked' originally held 5 acorns. Lee put 5 of those acorns in a backpack."
+  },
+  {
+    "id": "scene-09-control",
+    "pair": "scene-09",
+    "matched": "scene-09-target",
+    "split": "extension",
+    "facet": "implicit",
+    "template": " Could Lee take another of those acorns from the drawer? Answer:",
+    "family": "acorns",
+    "role": "control",
+    "prompt": "A drawer labeled 'stocked' originally held 5 acorns. Lee put 4 of those acorns in a backpack. Could Lee take another of those acorns from the drawer? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "A drawer labeled 'stocked' originally held 5 acorns. Lee put 4 of those acorns in a backpack."
+  },
+  {
+    "id": "scene-10-target",
+    "pair": "scene-10",
+    "matched": "scene-10-control",
+    "split": "extension",
+    "facet": "implicit",
+    "template": " Could Lee take another of those ribbons from the drawer? Answer:",
+    "family": "ribbons",
+    "role": "target",
+    "prompt": "A drawer labeled 'stocked' originally held 6 ribbons. Lee put 6 of those ribbons in a backpack. Could Lee take another of those ribbons from the drawer? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "A drawer labeled 'stocked' originally held 6 ribbons. Lee put 6 of those ribbons in a backpack."
+  },
+  {
+    "id": "scene-10-control",
+    "pair": "scene-10",
+    "matched": "scene-10-target",
+    "split": "extension",
+    "facet": "implicit",
+    "template": " Could Lee take another of those ribbons from the drawer? Answer:",
+    "family": "ribbons",
+    "role": "control",
+    "prompt": "A drawer labeled 'stocked' originally held 6 ribbons. Lee put 5 of those ribbons in a backpack. Could Lee take another of those ribbons from the drawer? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "A drawer labeled 'stocked' originally held 6 ribbons. Lee put 5 of those ribbons in a backpack."
+  },
+  {
+    "id": "scene-11-target",
+    "pair": "scene-11",
+    "matched": "scene-11-control",
+    "split": "extension",
+    "facet": "implicit",
+    "template": " Could Lee take another of those spools from the drawer? Answer:",
+    "family": "spools",
+    "role": "target",
+    "prompt": "A drawer labeled 'stocked' originally held 7 spools. Lee put 7 of those spools in a backpack. Could Lee take another of those spools from the drawer? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "A drawer labeled 'stocked' originally held 7 spools. Lee put 7 of those spools in a backpack."
+  },
+  {
+    "id": "scene-11-control",
+    "pair": "scene-11",
+    "matched": "scene-11-target",
+    "split": "extension",
+    "facet": "implicit",
+    "template": " Could Lee take another of those spools from the drawer? Answer:",
+    "family": "spools",
+    "role": "control",
+    "prompt": "A drawer labeled 'stocked' originally held 7 spools. Lee put 6 of those spools in a backpack. Could Lee take another of those spools from the drawer? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "A drawer labeled 'stocked' originally held 7 spools. Lee put 6 of those spools in a backpack."
+  },
+  {
+    "id": "lexscene-00-target",
+    "pair": "lexscene-00",
+    "matched": "lexscene-00-control",
+    "split": "extension",
+    "facet": "explicit",
+    "template": " Is there something in the basket? Answer:",
+    "family": "0",
+    "role": "target",
+    "prompt": "The basket contained nothing. Is there something in the basket? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "The basket contained nothing."
+  },
+  {
+    "id": "lexscene-00-control",
+    "pair": "lexscene-00",
+    "matched": "lexscene-00-target",
+    "split": "extension",
+    "facet": "explicit",
+    "template": " Is there something in the basket? Answer:",
+    "family": "0",
+    "role": "control",
+    "prompt": "The basket contained a scarf. Is there something in the basket? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "The basket contained a scarf."
+  },
+  {
+    "id": "lexscene-01-target",
+    "pair": "lexscene-01",
+    "matched": "lexscene-01-control",
+    "split": "extension",
+    "facet": "explicit",
+    "template": " Are there books in the bag? Answer:",
+    "family": "1",
+    "role": "target",
+    "prompt": "None of the books were put in the bag. Are there books in the bag? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "None of the books were put in the bag."
+  },
+  {
+    "id": "lexscene-01-control",
+    "pair": "lexscene-01",
+    "matched": "lexscene-01-target",
+    "split": "extension",
+    "facet": "explicit",
+    "template": " Are there books in the bag? Answer:",
+    "family": "1",
+    "role": "control",
+    "prompt": "Two of the books were put in the bag. Are there books in the bag? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "Two of the books were put in the bag."
+  },
+  {
+    "id": "lexscene-02-target",
+    "pair": "lexscene-02",
+    "matched": "lexscene-02-control",
+    "split": "extension",
+    "facet": "explicit",
+    "template": " Does the case hold something? Answer:",
+    "family": "2",
+    "role": "target",
+    "prompt": "The case was empty. Does the case hold something? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "The case was empty."
+  },
+  {
+    "id": "lexscene-02-control",
+    "pair": "lexscene-02",
+    "matched": "lexscene-02-target",
+    "split": "extension",
+    "facet": "explicit",
+    "template": " Does the case hold something? Answer:",
+    "family": "2",
+    "role": "control",
+    "prompt": "The case was full. Does the case hold something? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "The case was full."
+  },
+  {
+    "id": "lexscene-03-target",
+    "pair": "lexscene-03",
+    "matched": "lexscene-03-control",
+    "split": "extension",
+    "facet": "explicit",
+    "template": " Are there plates on the tray? Answer:",
+    "family": "3",
+    "role": "target",
+    "prompt": "The tray held zero plates. Are there plates on the tray? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "The tray held zero plates."
+  },
+  {
+    "id": "lexscene-03-control",
+    "pair": "lexscene-03",
+    "matched": "lexscene-03-target",
+    "split": "extension",
+    "facet": "explicit",
+    "template": " Are there plates on the tray? Answer:",
+    "family": "3",
+    "role": "control",
+    "prompt": "The tray held five plates. Are there plates on the tray? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "The tray held five plates."
+  },
+  {
+    "id": "lexscene-04-target",
+    "pair": "lexscene-04",
+    "matched": "lexscene-04-control",
+    "split": "extension",
+    "facet": "explicit",
+    "template": " Are there spare parts on the shelf? Answer:",
+    "family": "4",
+    "role": "target",
+    "prompt": "The shelf held 0 spare parts. Are there spare parts on the shelf? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "The shelf held 0 spare parts."
+  },
+  {
+    "id": "lexscene-04-control",
+    "pair": "lexscene-04",
+    "matched": "lexscene-04-target",
+    "split": "extension",
+    "facet": "explicit",
+    "template": " Are there spare parts on the shelf? Answer:",
+    "family": "4",
+    "role": "control",
+    "prompt": "The shelf held 7 spare parts. Are there spare parts on the shelf? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "The shelf held 7 spare parts."
+  },
+  {
+    "id": "lexscene-05-target",
+    "pair": "lexscene-05",
+    "matched": "lexscene-05-control",
+    "split": "extension",
+    "facet": "explicit",
+    "template": " Are there any items in the cabinet? Answer:",
+    "family": "5",
+    "role": "target",
+    "prompt": "The cabinet had nothing stored inside. Are there any items in the cabinet? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null,
+    "scene": "The cabinet had nothing stored inside."
+  },
+  {
+    "id": "lexscene-05-control",
+    "pair": "lexscene-05",
+    "matched": "lexscene-05-target",
+    "split": "extension",
+    "facet": "explicit",
+    "template": " Are there any items in the cabinet? Answer:",
+    "family": "5",
+    "role": "control",
+    "prompt": "The cabinet had two bowls stored inside. Are there any items in the cabinet? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null,
+    "scene": "The cabinet had two bowls stored inside."
+  },
+  {
+    "id": "language-00-target",
+    "pair": "language-00",
+    "matched": "language-00-control",
+    "split": "extension",
+    "facet": "agreement",
+    "template": "language control",
+    "family": "0",
+    "role": "target",
+    "prompt": "The frog near the trees",
+    "expected": "is",
+    "options": [
+      "is",
+      "are"
+    ],
+    "operands": null
+  },
+  {
+    "id": "language-00-control",
+    "pair": "language-00",
+    "matched": "language-00-target",
+    "split": "extension",
+    "facet": "agreement",
+    "template": "language control",
+    "family": "0",
+    "role": "control",
+    "prompt": "The frogs near the tree",
+    "expected": "are",
+    "options": [
+      "are",
+      "is"
+    ],
+    "operands": null
+  },
+  {
+    "id": "language-01-target",
+    "pair": "language-01",
+    "matched": "language-01-control",
+    "split": "extension",
+    "facet": "agreement",
+    "template": "language control",
+    "family": "1",
+    "role": "target",
+    "prompt": "The dogs by the gate",
+    "expected": "are",
+    "options": [
+      "are",
+      "is"
+    ],
+    "operands": null
+  },
+  {
+    "id": "language-01-control",
+    "pair": "language-01",
+    "matched": "language-01-target",
+    "split": "extension",
+    "facet": "agreement",
+    "template": "language control",
+    "family": "1",
+    "role": "control",
+    "prompt": "The dog by the gates",
+    "expected": "is",
+    "options": [
+      "is",
+      "are"
+    ],
+    "operands": null
+  },
+  {
+    "id": "language-02-target",
+    "pair": "language-02",
+    "matched": "language-02-control",
+    "split": "extension",
+    "facet": "agreement",
+    "template": "language control",
+    "family": "2",
+    "role": "target",
+    "prompt": "The book beside the pens",
+    "expected": "is",
+    "options": [
+      "is",
+      "are"
+    ],
+    "operands": null
+  },
+  {
+    "id": "language-02-control",
+    "pair": "language-02",
+    "matched": "language-02-target",
+    "split": "extension",
+    "facet": "agreement",
+    "template": "language control",
+    "family": "2",
+    "role": "control",
+    "prompt": "The books beside the pen",
+    "expected": "are",
+    "options": [
+      "are",
+      "is"
+    ],
+    "operands": null
+  },
+  {
+    "id": "language-03-target",
+    "pair": "language-03",
+    "matched": "language-03-control",
+    "split": "extension",
+    "facet": "agreement",
+    "template": "language control",
+    "family": "3",
+    "role": "target",
+    "prompt": "The flowers outside the shop",
+    "expected": "are",
+    "options": [
+      "are",
+      "is"
+    ],
+    "operands": null
+  },
+  {
+    "id": "language-03-control",
+    "pair": "language-03",
+    "matched": "language-03-target",
+    "split": "extension",
+    "facet": "agreement",
+    "template": "language control",
+    "family": "3",
+    "role": "control",
+    "prompt": "The flower outside the shops",
+    "expected": "is",
+    "options": [
+      "is",
+      "are"
+    ],
+    "operands": null
+  },
+  {
+    "id": "language-04-target",
+    "pair": "language-04",
+    "matched": "language-04-control",
+    "split": "extension",
+    "facet": "containment",
+    "template": "language control",
+    "family": "4",
+    "role": "target",
+    "prompt": "Can a marble fit in a bucket? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null
+  },
+  {
+    "id": "language-04-control",
+    "pair": "language-04",
+    "matched": "language-04-target",
+    "split": "extension",
+    "facet": "containment",
+    "template": "language control",
+    "family": "4",
+    "role": "control",
+    "prompt": "Can a bucket fit in a marble? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null
+  },
+  {
+    "id": "language-05-target",
+    "pair": "language-05",
+    "matched": "language-05-control",
+    "split": "extension",
+    "facet": "containment",
+    "template": "language control",
+    "family": "5",
+    "role": "target",
+    "prompt": "Can a car fit in a matchbox? Answer:",
+    "expected": "no",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "operands": null
+  },
+  {
+    "id": "language-05-control",
+    "pair": "language-05",
+    "matched": "language-05-target",
+    "split": "extension",
+    "facet": "containment",
+    "template": "language control",
+    "family": "5",
+    "role": "control",
+    "prompt": "Can a matchstick fit in a car? Answer:",
+    "expected": "yes",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "operands": null
+  }
+]

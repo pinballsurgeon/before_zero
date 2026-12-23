@@ -1,0 +1,2433 @@
+{
+  "summary": {
+    "train": {
+      "pairs": 40,
+      "both_pass": 23,
+      "zero": 37,
+      "nonzero": 26,
+      "unique_numbers": 40,
+      "number_min": 10,
+      "number_max": 88
+    },
+    "dev": {
+      "pairs": 40,
+      "both_pass": 25,
+      "zero": 38,
+      "nonzero": 27,
+      "unique_numbers": 40,
+      "number_min": 11,
+      "number_max": 89
+    },
+    "test": {
+      "pairs": 40,
+      "both_pass": 27,
+      "zero": 28,
+      "nonzero": 36,
+      "unique_numbers": 40,
+      "number_min": 10,
+      "number_max": 87
+    }
+  },
+  "pairs": [
+    {
+      "id": 0,
+      "split": "train",
+      "number": 10,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 10 minus 10? Answer:",
+          "expected": "0",
+          "generated": "10 minus",
+          "passed": false
+        },
+        {
+          "prompt": "What is 10 minus 9? Answer:",
+          "expected": "1",
+          "generated": "10 minus",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "split": "dev",
+      "number": 11,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 11 minus 11? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 11 minus 10? Answer:",
+          "expected": "1",
+          "generated": "11 minus",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "split": "test",
+      "number": 12,
+      "template": "Find the difference between {a} and {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Find the difference between 12 and 12. Answer:",
+          "expected": "0",
+          "generated": "0",
+          "passed": true
+        },
+        {
+          "prompt": "Find the difference between 12 and 11. Answer:",
+          "expected": "1",
+          "generated": "12 -",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "split": "train",
+      "number": 13,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 13 - 13. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 13 - 12. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "split": "dev",
+      "number": 14,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 14 - 14. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 14 - 13. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "split": "test",
+      "number": 15,
+      "template": "If you remove {b} from {a}, how many remain? Answer:",
+      "prompts": [
+        {
+          "prompt": "If you remove 15 from 15, how many remain? Answer:",
+          "expected": "0",
+          "generated": "14.",
+          "passed": false
+        },
+        {
+          "prompt": "If you remove 14 from 15, how many remain? Answer:",
+          "expected": "1",
+          "generated": "14 is",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "split": "train",
+      "number": 16,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 16 from 16. The result is",
+          "expected": "0",
+          "generated": "16.",
+          "passed": false
+        },
+        {
+          "prompt": "Subtract 15 from 16. The result is",
+          "expected": "1",
+          "generated": "11.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "split": "dev",
+      "number": 17,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 17 from 17. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 16 from 17. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "split": "test",
+      "number": 18,
+      "template": "Work out {a} - {b}. The answer is",
+      "prompts": [
+        {
+          "prompt": "Work out 18 - 18. The answer is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Work out 18 - 17. The answer is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "split": "train",
+      "number": 19,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 19 minus 19? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 19 minus 18? Answer:",
+          "expected": "1",
+          "generated": "19 minus",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "split": "dev",
+      "number": 20,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 20 minus 20? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 20 minus 19? Answer:",
+          "expected": "1",
+          "generated": "20 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "split": "test",
+      "number": 21,
+      "template": "{a} - {b} =",
+      "prompts": [
+        {
+          "prompt": "21 - 21 =",
+          "expected": "0",
+          "generated": "0",
+          "passed": true
+        },
+        {
+          "prompt": "21 - 20 =",
+          "expected": "1",
+          "generated": "11",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "split": "train",
+      "number": 22,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 22 - 22. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 22 - 21. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "split": "dev",
+      "number": 23,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 23 - 23. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 23 - 22. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "split": "test",
+      "number": 24,
+      "template": "Find the difference between {a} and {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Find the difference between 24 and 24. Answer:",
+          "expected": "0",
+          "generated": "0",
+          "passed": true
+        },
+        {
+          "prompt": "Find the difference between 24 and 23. Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "split": "train",
+      "number": 25,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 25 from 25. The result is",
+          "expected": "0",
+          "generated": "20.",
+          "passed": false
+        },
+        {
+          "prompt": "Subtract 24 from 25. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "split": "dev",
+      "number": 26,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 26 from 26. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 25 from 26. The result is",
+          "expected": "1",
+          "generated": "11.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "split": "test",
+      "number": 27,
+      "template": "If you remove {b} from {a}, how many remain? Answer:",
+      "prompts": [
+        {
+          "prompt": "If you remove 27 from 27, how many remain? Answer:",
+          "expected": "0",
+          "generated": "26.",
+          "passed": false
+        },
+        {
+          "prompt": "If you remove 26 from 27, how many remain? Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "split": "train",
+      "number": 28,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 28 minus 28? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 28 minus 27? Answer:",
+          "expected": "1",
+          "generated": "28 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "split": "dev",
+      "number": 29,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 29 minus 29? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 29 minus 28? Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "split": "test",
+      "number": 30,
+      "template": "Work out {a} - {b}. The answer is",
+      "prompts": [
+        {
+          "prompt": "Work out 30 - 30. The answer is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Work out 30 - 29. The answer is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "split": "train",
+      "number": 31,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 31 - 31. Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 31 - 30. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "split": "dev",
+      "number": 32,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 32 - 32. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 32 - 31. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "split": "test",
+      "number": 33,
+      "template": "{a} - {b} =",
+      "prompts": [
+        {
+          "prompt": "33 - 33 =",
+          "expected": "0",
+          "generated": "12",
+          "passed": false
+        },
+        {
+          "prompt": "33 - 32 =",
+          "expected": "1",
+          "generated": "12",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "split": "train",
+      "number": 34,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 34 from 34. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 33 from 34. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "split": "dev",
+      "number": 35,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 35 from 35. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 34 from 35. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "split": "test",
+      "number": 36,
+      "template": "Find the difference between {a} and {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Find the difference between 36 and 36. Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Find the difference between 36 and 35. Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "split": "train",
+      "number": 37,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 37 minus 37? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 37 minus 36? Answer:",
+          "expected": "1",
+          "generated": "37 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "split": "dev",
+      "number": 38,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 38 minus 38? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 38 minus 37? Answer:",
+          "expected": "1",
+          "generated": "38 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "split": "test",
+      "number": 39,
+      "template": "If you remove {b} from {a}, how many remain? Answer:",
+      "prompts": [
+        {
+          "prompt": "If you remove 39 from 39, how many remain? Answer:",
+          "expected": "0",
+          "generated": "39 -",
+          "passed": false
+        },
+        {
+          "prompt": "If you remove 38 from 39, how many remain? Answer:",
+          "expected": "1",
+          "generated": "11.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "split": "train",
+      "number": 40,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 40 - 40. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 40 - 39. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "split": "dev",
+      "number": 41,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 41 - 41. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 41 - 40. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "split": "test",
+      "number": 42,
+      "template": "Work out {a} - {b}. The answer is",
+      "prompts": [
+        {
+          "prompt": "Work out 42 - 42. The answer is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Work out 42 - 41. The answer is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "split": "train",
+      "number": 43,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 43 from 43. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 42 from 43. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "split": "dev",
+      "number": 44,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 44 from 44. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 43 from 44. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "split": "test",
+      "number": 45,
+      "template": "{a} - {b} =",
+      "prompts": [
+        {
+          "prompt": "45 - 45 =",
+          "expected": "0",
+          "generated": "0",
+          "passed": true
+        },
+        {
+          "prompt": "45 - 44 =",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "split": "train",
+      "number": 46,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 46 minus 46? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 46 minus 45? Answer:",
+          "expected": "1",
+          "generated": "46 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "split": "dev",
+      "number": 47,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 47 minus 47? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 47 minus 46? Answer:",
+          "expected": "1",
+          "generated": "47 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "split": "test",
+      "number": 48,
+      "template": "Find the difference between {a} and {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Find the difference between 48 and 48. Answer:",
+          "expected": "0",
+          "generated": "0",
+          "passed": true
+        },
+        {
+          "prompt": "Find the difference between 48 and 47. Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "split": "train",
+      "number": 49,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 49 - 49. Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 49 - 48. Answer:",
+          "expected": "1",
+          "generated": "0.0",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "split": "dev",
+      "number": 50,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 50 - 50. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 50 - 49. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "split": "test",
+      "number": 51,
+      "template": "If you remove {b} from {a}, how many remain? Answer:",
+      "prompts": [
+        {
+          "prompt": "If you remove 51 from 51, how many remain? Answer:",
+          "expected": "0",
+          "generated": "49.",
+          "passed": false
+        },
+        {
+          "prompt": "If you remove 50 from 51, how many remain? Answer:",
+          "expected": "1",
+          "generated": "46.",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "split": "train",
+      "number": 52,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 52 from 52. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 51 from 52. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "split": "dev",
+      "number": 53,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 53 from 53. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 52 from 53. The result is",
+          "expected": "1",
+          "generated": "2.",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "split": "test",
+      "number": 54,
+      "template": "Work out {a} - {b}. The answer is",
+      "prompts": [
+        {
+          "prompt": "Work out 54 - 54. The answer is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Work out 54 - 53. The answer is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "split": "train",
+      "number": 55,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 55 minus 55? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 55 minus 54? Answer:",
+          "expected": "1",
+          "generated": "55 -",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "split": "dev",
+      "number": 56,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 56 minus 56? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 56 minus 55? Answer:",
+          "expected": "1",
+          "generated": "56 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "split": "test",
+      "number": 57,
+      "template": "{a} - {b} =",
+      "prompts": [
+        {
+          "prompt": "57 - 57 =",
+          "expected": "0",
+          "generated": "0",
+          "passed": true
+        },
+        {
+          "prompt": "57 - 56 =",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "split": "train",
+      "number": 58,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 58 - 58. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 58 - 57. Answer:",
+          "expected": "1",
+          "generated": "0.0",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "split": "dev",
+      "number": 59,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 59 - 59. Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 59 - 58. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "split": "test",
+      "number": 60,
+      "template": "Find the difference between {a} and {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Find the difference between 60 and 60. Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Find the difference between 60 and 59. Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "split": "train",
+      "number": 61,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 61 from 61. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 60 from 61. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "split": "dev",
+      "number": 62,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 62 from 62. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 61 from 62. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "split": "test",
+      "number": 63,
+      "template": "If you remove {b} from {a}, how many remain? Answer:",
+      "prompts": [
+        {
+          "prompt": "If you remove 63 from 63, how many remain? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "If you remove 62 from 63, how many remain? Answer:",
+          "expected": "1",
+          "generated": "3",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "split": "train",
+      "number": 64,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 64 minus 64? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 64 minus 63? Answer:",
+          "expected": "1",
+          "generated": "64 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "split": "dev",
+      "number": 65,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 65 minus 65? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 65 minus 64? Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "split": "test",
+      "number": 66,
+      "template": "Work out {a} - {b}. The answer is",
+      "prompts": [
+        {
+          "prompt": "Work out 66 - 66. The answer is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Work out 66 - 65. The answer is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "split": "train",
+      "number": 67,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 67 - 67. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 67 - 66. Answer:",
+          "expected": "1",
+          "generated": "0.0",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "split": "dev",
+      "number": 68,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 68 - 68. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 68 - 67. Answer:",
+          "expected": "1",
+          "generated": "0.0",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "split": "test",
+      "number": 69,
+      "template": "{a} - {b} =",
+      "prompts": [
+        {
+          "prompt": "69 - 69 =",
+          "expected": "0",
+          "generated": "0",
+          "passed": true
+        },
+        {
+          "prompt": "69 - 68 =",
+          "expected": "1",
+          "generated": "10",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "split": "train",
+      "number": 70,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 70 from 70. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 69 from 70. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "split": "dev",
+      "number": 71,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 71 from 71. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 70 from 71. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "split": "test",
+      "number": 72,
+      "template": "Find the difference between {a} and {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Find the difference between 72 and 72. Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Find the difference between 72 and 71. Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "split": "train",
+      "number": 73,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 73 minus 73? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 73 minus 72? Answer:",
+          "expected": "1",
+          "generated": "73 -",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "split": "dev",
+      "number": 74,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 74 minus 74? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 74 minus 73? Answer:",
+          "expected": "1",
+          "generated": "74 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "split": "test",
+      "number": 75,
+      "template": "If you remove {b} from {a}, how many remain? Answer:",
+      "prompts": [
+        {
+          "prompt": "If you remove 75 from 75, how many remain? Answer:",
+          "expected": "0",
+          "generated": "50.",
+          "passed": false
+        },
+        {
+          "prompt": "If you remove 74 from 75, how many remain? Answer:",
+          "expected": "1",
+          "generated": "2",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "split": "train",
+      "number": 76,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 76 - 76. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 76 - 75. Answer:",
+          "expected": "1",
+          "generated": "0.0",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "split": "dev",
+      "number": 77,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 77 - 77. Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 77 - 76. Answer:",
+          "expected": "1",
+          "generated": "0.0",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "split": "test",
+      "number": 78,
+      "template": "Work out {a} - {b}. The answer is",
+      "prompts": [
+        {
+          "prompt": "Work out 78 - 78. The answer is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Work out 78 - 77. The answer is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "split": "train",
+      "number": 79,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 79 from 79. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 78 from 79. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "split": "dev",
+      "number": 80,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 80 from 80. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 79 from 80. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "split": "test",
+      "number": 81,
+      "template": "{a} - {b} =",
+      "prompts": [
+        {
+          "prompt": "81 - 81 =",
+          "expected": "0",
+          "generated": "10",
+          "passed": false
+        },
+        {
+          "prompt": "81 - 80 =",
+          "expected": "1",
+          "generated": "11",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "split": "train",
+      "number": 82,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 82 minus 82? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 82 minus 81? Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "split": "dev",
+      "number": 83,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 83 minus 83? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 83 minus 82? Answer:",
+          "expected": "1",
+          "generated": "83 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "split": "test",
+      "number": 84,
+      "template": "Find the difference between {a} and {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Find the difference between 84 and 84. Answer:",
+          "expected": "0",
+          "generated": "0",
+          "passed": true
+        },
+        {
+          "prompt": "Find the difference between 84 and 83. Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "split": "train",
+      "number": 85,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 85 - 85. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 85 - 84. Answer:",
+          "expected": "1",
+          "generated": "0.0",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "split": "dev",
+      "number": 86,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 86 - 86. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 86 - 85. Answer:",
+          "expected": "1",
+          "generated": "0.0",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "split": "test",
+      "number": 87,
+      "template": "If you remove {b} from {a}, how many remain? Answer:",
+      "prompts": [
+        {
+          "prompt": "If you remove 87 from 87, how many remain? Answer:",
+          "expected": "0",
+          "generated": "87 -",
+          "passed": false
+        },
+        {
+          "prompt": "If you remove 86 from 87, how many remain? Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "split": "train",
+      "number": 88,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 88 from 88. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 87 from 88. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "split": "dev",
+      "number": 89,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 89 from 89. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 88 from 89. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "split": "test",
+      "number": 10,
+      "template": "Work out {a} - {b}. The answer is",
+      "prompts": [
+        {
+          "prompt": "Work out 10 - 10. The answer is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Work out 10 - 9. The answer is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "split": "train",
+      "number": 11,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 11 minus 11? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 11 minus 10? Answer:",
+          "expected": "1",
+          "generated": "11 minus",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "split": "dev",
+      "number": 12,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 12 minus 12? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 12 minus 11? Answer:",
+          "expected": "1",
+          "generated": "12 minus",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "split": "test",
+      "number": 13,
+      "template": "{a} - {b} =",
+      "prompts": [
+        {
+          "prompt": "13 - 13 =",
+          "expected": "0",
+          "generated": "13",
+          "passed": false
+        },
+        {
+          "prompt": "13 - 12 =",
+          "expected": "1",
+          "generated": "13",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "split": "train",
+      "number": 14,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 14 - 14. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 14 - 13. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "split": "dev",
+      "number": 15,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 15 - 15. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 15 - 14. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "split": "test",
+      "number": 16,
+      "template": "Find the difference between {a} and {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Find the difference between 16 and 16. Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Find the difference between 16 and 15. Answer:",
+          "expected": "1",
+          "generated": "16 -",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "split": "train",
+      "number": 17,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 17 from 17. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 16 from 17. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "split": "dev",
+      "number": 18,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 18 from 18. The result is",
+          "expected": "0",
+          "generated": "7.",
+          "passed": false
+        },
+        {
+          "prompt": "Subtract 17 from 18. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "split": "test",
+      "number": 19,
+      "template": "If you remove {b} from {a}, how many remain? Answer:",
+      "prompts": [
+        {
+          "prompt": "If you remove 19 from 19, how many remain? Answer:",
+          "expected": "0",
+          "generated": "18.",
+          "passed": false
+        },
+        {
+          "prompt": "If you remove 18 from 19, how many remain? Answer:",
+          "expected": "1",
+          "generated": "17.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "split": "train",
+      "number": 20,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 20 minus 20? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 20 minus 19? Answer:",
+          "expected": "1",
+          "generated": "20 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "split": "dev",
+      "number": 21,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 21 minus 21? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 21 minus 20? Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "split": "test",
+      "number": 22,
+      "template": "Work out {a} - {b}. The answer is",
+      "prompts": [
+        {
+          "prompt": "Work out 22 - 22. The answer is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Work out 22 - 21. The answer is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "split": "train",
+      "number": 23,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 23 - 23. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 23 - 22. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "split": "dev",
+      "number": 24,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 24 - 24. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 24 - 23. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "split": "test",
+      "number": 25,
+      "template": "{a} - {b} =",
+      "prompts": [
+        {
+          "prompt": "25 - 25 =",
+          "expected": "0",
+          "generated": "0",
+          "passed": true
+        },
+        {
+          "prompt": "25 - 24 =",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "split": "train",
+      "number": 26,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 26 from 26. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 25 from 26. The result is",
+          "expected": "1",
+          "generated": "11.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "split": "dev",
+      "number": 27,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 27 from 27. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 26 from 27. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "split": "test",
+      "number": 28,
+      "template": "Find the difference between {a} and {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Find the difference between 28 and 28. Answer:",
+          "expected": "0",
+          "generated": "0",
+          "passed": true
+        },
+        {
+          "prompt": "Find the difference between 28 and 27. Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "split": "train",
+      "number": 29,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 29 minus 29? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 29 minus 28? Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "split": "dev",
+      "number": 30,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 30 minus 30? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 30 minus 29? Answer:",
+          "expected": "1",
+          "generated": "30 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "split": "test",
+      "number": 31,
+      "template": "If you remove {b} from {a}, how many remain? Answer:",
+      "prompts": [
+        {
+          "prompt": "If you remove 31 from 31, how many remain? Answer:",
+          "expected": "0",
+          "generated": "30.",
+          "passed": false
+        },
+        {
+          "prompt": "If you remove 30 from 31, how many remain? Answer:",
+          "expected": "1",
+          "generated": "2",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "split": "train",
+      "number": 32,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 32 - 32. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 32 - 31. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "split": "dev",
+      "number": 33,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 33 - 33. Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 33 - 32. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "split": "test",
+      "number": 34,
+      "template": "Work out {a} - {b}. The answer is",
+      "prompts": [
+        {
+          "prompt": "Work out 34 - 34. The answer is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Work out 34 - 33. The answer is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "split": "train",
+      "number": 35,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 35 from 35. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 34 from 35. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "split": "dev",
+      "number": 36,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 36 from 36. The result is",
+          "expected": "0",
+          "generated": "32.",
+          "passed": false
+        },
+        {
+          "prompt": "Subtract 35 from 36. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "split": "test",
+      "number": 37,
+      "template": "{a} - {b} =",
+      "prompts": [
+        {
+          "prompt": "37 - 37 =",
+          "expected": "0",
+          "generated": "0",
+          "passed": true
+        },
+        {
+          "prompt": "37 - 36 =",
+          "expected": "1",
+          "generated": "17",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "split": "train",
+      "number": 38,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 38 minus 38? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 38 minus 37? Answer:",
+          "expected": "1",
+          "generated": "38 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "split": "dev",
+      "number": 39,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 39 minus 39? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 39 minus 38? Answer:",
+          "expected": "1",
+          "generated": "39 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "split": "test",
+      "number": 40,
+      "template": "Find the difference between {a} and {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Find the difference between 40 and 40. Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Find the difference between 40 and 39. Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "split": "train",
+      "number": 41,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 41 - 41. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 41 - 40. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "split": "dev",
+      "number": 42,
+      "template": "Calculate {a} - {b}. Answer:",
+      "prompts": [
+        {
+          "prompt": "Calculate 42 - 42. Answer:",
+          "expected": "0",
+          "generated": "0.0",
+          "passed": true
+        },
+        {
+          "prompt": "Calculate 42 - 41. Answer:",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "split": "test",
+      "number": 43,
+      "template": "If you remove {b} from {a}, how many remain? Answer:",
+      "prompts": [
+        {
+          "prompt": "If you remove 43 from 43, how many remain? Answer:",
+          "expected": "0",
+          "generated": "42.",
+          "passed": false
+        },
+        {
+          "prompt": "If you remove 42 from 43, how many remain? Answer:",
+          "expected": "1",
+          "generated": "1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "split": "train",
+      "number": 44,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 44 from 44. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 43 from 44. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "split": "dev",
+      "number": 45,
+      "template": "Subtract {b} from {a}. The result is",
+      "prompts": [
+        {
+          "prompt": "Subtract 45 from 45. The result is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Subtract 44 from 45. The result is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "split": "test",
+      "number": 46,
+      "template": "Work out {a} - {b}. The answer is",
+      "prompts": [
+        {
+          "prompt": "Work out 46 - 46. The answer is",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "Work out 46 - 45. The answer is",
+          "expected": "1",
+          "generated": "1.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "split": "train",
+      "number": 47,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 47 minus 47? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 47 minus 46? Answer:",
+          "expected": "1",
+          "generated": "47 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "split": "dev",
+      "number": 48,
+      "template": "What is {a} minus {b}? Answer:",
+      "prompts": [
+        {
+          "prompt": "What is 48 minus 48? Answer:",
+          "expected": "0",
+          "generated": "0.",
+          "passed": true
+        },
+        {
+          "prompt": "What is 48 minus 47? Answer:",
+          "expected": "1",
+          "generated": "48 minus",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "split": "test",
+      "number": 49,
+      "template": "{a} - {b} =",
+      "prompts": [
+        {
+          "prompt": "49 - 49 =",
+          "expected": "0",
+          "generated": "0",
+          "passed": true
+        },
+        {
+          "prompt": "49 - 48 =",
+          "expected": "1",
+          "generated": "12",
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

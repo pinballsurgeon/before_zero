@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Cite the technical report and the revision used.
+title: "Before Zero: rank-one subtraction edits in SmolLM2-360M"
+type: software
+authors:
+  - name: Before Zero contributors
+version: 0.1.0
+repository-code: https://github.com/pinballsurgeon/before_zero
+license: Apache-2.0

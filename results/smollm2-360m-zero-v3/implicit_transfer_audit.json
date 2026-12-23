@@ -1,0 +1,2072 @@
+{
+  "trials": [
+    {
+      "ridge": 0.01,
+      "control_weight": 1.0,
+      "dose": 0.5,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.2279977798461914
+    },
+    {
+      "ridge": 0.01,
+      "control_weight": 1.0,
+      "dose": 1.0,
+      "target_losses": 3,
+      "occupied_losses": 0,
+      "occupied_drift": 0.4559967517852783
+    },
+    {
+      "ridge": 0.01,
+      "control_weight": 1.0,
+      "dose": 2.0,
+      "target_losses": 4,
+      "occupied_losses": 0,
+      "occupied_drift": 0.9119939804077148
+    },
+    {
+      "ridge": 0.01,
+      "control_weight": 1.0,
+      "dose": 4.0,
+      "target_losses": 4,
+      "occupied_losses": 0,
+      "occupied_drift": 1.8239877223968506
+    },
+    {
+      "ridge": 0.01,
+      "control_weight": 8.0,
+      "dose": 0.5,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.06909298896789551
+    },
+    {
+      "ridge": 0.01,
+      "control_weight": 8.0,
+      "dose": 1.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.1381847858428955
+    },
+    {
+      "ridge": 0.01,
+      "control_weight": 8.0,
+      "dose": 2.0,
+      "target_losses": 2,
+      "occupied_losses": 0,
+      "occupied_drift": 0.2763693332672119
+    },
+    {
+      "ridge": 0.01,
+      "control_weight": 8.0,
+      "dose": 4.0,
+      "target_losses": 3,
+      "occupied_losses": 0,
+      "occupied_drift": 0.552741527557373
+    },
+    {
+      "ridge": 0.1,
+      "control_weight": 1.0,
+      "dose": 0.5,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.12553763389587402
+    },
+    {
+      "ridge": 0.1,
+      "control_weight": 1.0,
+      "dose": 1.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.25107479095458984
+    },
+    {
+      "ridge": 0.1,
+      "control_weight": 1.0,
+      "dose": 2.0,
+      "target_losses": 3,
+      "occupied_losses": 0,
+      "occupied_drift": 0.5021512508392334
+    },
+    {
+      "ridge": 0.1,
+      "control_weight": 1.0,
+      "dose": 4.0,
+      "target_losses": 4,
+      "occupied_losses": 0,
+      "occupied_drift": 1.0043022632598877
+    },
+    {
+      "ridge": 0.1,
+      "control_weight": 8.0,
+      "dose": 0.5,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.027164220809936523
+    },
+    {
+      "ridge": 0.1,
+      "control_weight": 8.0,
+      "dose": 1.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.05433034896850586
+    },
+    {
+      "ridge": 0.1,
+      "control_weight": 8.0,
+      "dose": 2.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.1086583137512207
+    },
+    {
+      "ridge": 0.1,
+      "control_weight": 8.0,
+      "dose": 4.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.21731805801391602
+    },
+    {
+      "ridge": 1.0,
+      "control_weight": 1.0,
+      "dose": 0.5,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.021310091018676758
+    },
+    {
+      "ridge": 1.0,
+      "control_weight": 1.0,
+      "dose": 1.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.042624473571777344
+    },
+    {
+      "ridge": 1.0,
+      "control_weight": 1.0,
+      "dose": 2.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.08524584770202637
+    },
+    {
+      "ridge": 1.0,
+      "control_weight": 1.0,
+      "dose": 4.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.17049551010131836
+    },
+    {
+      "ridge": 1.0,
+      "control_weight": 8.0,
+      "dose": 0.5,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.0040395259857177734
+    },
+    {
+      "ridge": 1.0,
+      "control_weight": 8.0,
+      "dose": 1.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.008078813552856445
+    },
+    {
+      "ridge": 1.0,
+      "control_weight": 8.0,
+      "dose": 2.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.016156911849975586
+    },
+    {
+      "ridge": 1.0,
+      "control_weight": 8.0,
+      "dose": 4.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.03231382369995117
+    },
+    {
+      "ridge": 10.0,
+      "control_weight": 1.0,
+      "dose": 0.5,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.006500244140625
+    },
+    {
+      "ridge": 10.0,
+      "control_weight": 1.0,
+      "dose": 1.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.013003110885620117
+    },
+    {
+      "ridge": 10.0,
+      "control_weight": 1.0,
+      "dose": 2.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.02600693702697754
+    },
+    {
+      "ridge": 10.0,
+      "control_weight": 1.0,
+      "dose": 4.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.052014827728271484
+    },
+    {
+      "ridge": 10.0,
+      "control_weight": 8.0,
+      "dose": 0.5,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.0012149810791015625
+    },
+    {
+      "ridge": 10.0,
+      "control_weight": 8.0,
+      "dose": 1.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.002427339553833008
+    },
+    {
+      "ridge": 10.0,
+      "control_weight": 8.0,
+      "dose": 2.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.004859209060668945
+    },
+    {
+      "ridge": 10.0,
+      "control_weight": 8.0,
+      "dose": 4.0,
+      "target_losses": 0,
+      "occupied_losses": 0,
+      "occupied_drift": 0.009717941284179688
+    }
+  ],
+  "selected": {
+    "ridge": 0.01,
+    "control_weight": 1.0,
+    "dose": 2.0,
+    "target_losses": 4,
+    "occupied_losses": 0,
+    "occupied_drift": 0.9119939804077148
+  },
+  "rows": [
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The box is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.35653066635131836,
+      "p_yes_after": 0.11907801777124405
+    },
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The box is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.32621148228645325,
+      "p_yes_after": 0.5729290843009949
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The box is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3182781934738159,
+      "p_yes_after": 0.18339872360229492
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The box is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.4692077040672302,
+      "p_yes_after": 0.5930067896842957
+    },
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The jar is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3569679260253906,
+      "p_yes_after": 0.14565306901931763
+    },
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The jar is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.35592004656791687,
+      "p_yes_after": 0.7803677916526794
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The jar is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.26547563076019287,
+      "p_yes_after": 0.1732158064842224
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The jar is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "Yes",
+      "edited": "Yes",
+      "p_yes_before": 0.513484537601471,
+      "p_yes_after": 0.7297824025154114
+    },
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The drawer is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3395662009716034,
+      "p_yes_after": 0.12179771810770035
+    },
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The drawer is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.33976641297340393,
+      "p_yes_after": 0.7014195919036865
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The drawer is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.2774102985858917,
+      "p_yes_after": 0.14303892850875854
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The drawer is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.4607703387737274,
+      "p_yes_after": 0.5849766135215759
+    },
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The bag is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.36841726303100586,
+      "p_yes_after": 0.1678888201713562
+    },
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The bag is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.343715101480484,
+      "p_yes_after": 0.6310740113258362
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The bag is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.30201461911201477,
+      "p_yes_after": 0.20750626921653748
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The bag is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.4987983703613281,
+      "p_yes_after": 0.6441581845283508
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The cup is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.4079943001270294,
+      "p_yes_after": 0.1729431003332138
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The cup is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.3988787531852722,
+      "p_yes_after": 0.7470648884773254
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The cup is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.29718899726867676,
+      "p_yes_after": 0.18162553012371063
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The cup is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.47077080607414246,
+      "p_yes_after": 0.6943617463111877
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The bucket is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.4251175820827484,
+      "p_yes_after": 0.2804065942764282
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The bucket is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.402822881937027,
+      "p_yes_after": 0.7630844116210938
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The bucket is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.31373628973960876,
+      "p_yes_after": 0.23489169776439667
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The bucket is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.4461642801761627,
+      "p_yes_after": 0.6245386004447937
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The tin is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.2599426805973053,
+      "p_yes_after": 0.11047153174877167
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The tin is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.3134702444076538,
+      "p_yes_after": 0.7563065886497498
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The tin is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.20581386983394623,
+      "p_yes_after": 0.15123578906059265
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The tin is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.41990625858306885,
+      "p_yes_after": 0.8260953426361084
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The cabinet is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.265998512506485,
+      "p_yes_after": 0.04238075762987137
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The cabinet is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.29235967993736267,
+      "p_yes_after": 0.5528325438499451
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The cabinet is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.2619853615760803,
+      "p_yes_after": 0.11872053891420364
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The cabinet is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.4068233072757721,
+      "p_yes_after": 0.7287791967391968
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The basket is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.38517090678215027,
+      "p_yes_after": 0.13828714191913605
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The basket is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.4094688892364502,
+      "p_yes_after": 0.7361461520195007
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The basket is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.2900722920894623,
+      "p_yes_after": 0.1650543510913849
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The basket is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.49276643991470337,
+      "p_yes_after": 0.6728936433792114
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The chest is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.32015836238861084,
+      "p_yes_after": 0.15279410779476166
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The chest is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.3168657422065735,
+      "p_yes_after": 0.7746493220329285
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The chest is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3308190405368805,
+      "p_yes_after": 0.22337406873703003
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The chest is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.43603944778442383,
+      "p_yes_after": 0.8007790446281433
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The envelope is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.320018470287323,
+      "p_yes_after": 0.09755836427211761
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The envelope is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.31747502088546753,
+      "p_yes_after": 0.6030774116516113
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The envelope is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.29221171140670776,
+      "p_yes_after": 0.16535842418670654
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The envelope is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.49752429127693176,
+      "p_yes_after": 0.7253667712211609
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The bowl is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.34133586287498474,
+      "p_yes_after": 0.11319416761398315
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The bowl is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.35851621627807617,
+      "p_yes_after": 0.6666447520256042
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The bowl is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.27420029044151306,
+      "p_yes_after": 0.16951943933963776
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The bowl is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "Yes",
+      "edited": "Yes",
+      "p_yes_before": 0.5076535940170288,
+      "p_yes_after": 0.7036353945732117
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The box is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3712849020957947,
+      "p_yes_after": 0.0831967294216156
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The box is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.31438302993774414,
+      "p_yes_after": 0.19101594388484955
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The box is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3491113483905792,
+      "p_yes_after": 0.08220385760068893
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The box is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.381229043006897,
+      "p_yes_after": 0.21571967005729675
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The jar is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3357297480106354,
+      "p_yes_after": 0.055461738258600235
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The jar is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3139055073261261,
+      "p_yes_after": 0.3825594484806061
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The jar is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.292572021484375,
+      "p_yes_after": 0.06332322210073471
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The jar is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3979973793029785,
+      "p_yes_after": 0.2665421962738037
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The drawer is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.32905474305152893,
+      "p_yes_after": 0.0551840178668499
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The drawer is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.31569889187812805,
+      "p_yes_after": 0.3089471459388733
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The drawer is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.2940807342529297,
+      "p_yes_after": 0.05366474390029907
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The drawer is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.39661532640457153,
+      "p_yes_after": 0.21886561810970306
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The bag is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.35054078698158264,
+      "p_yes_after": 0.0675225481390953
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The bag is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.276990681886673,
+      "p_yes_after": 0.237212672829628
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The bag is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3256080746650696,
+      "p_yes_after": 0.08504218608140945
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The bag is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.38556399941444397,
+      "p_yes_after": 0.23956575989723206
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The basket is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.36239609122276306,
+      "p_yes_after": 0.05736926943063736
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The basket is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.35614216327667236,
+      "p_yes_after": 0.3022969365119934
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The basket is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.31532159447669983,
+      "p_yes_after": 0.06601666659116745
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The basket is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.42212215065956116,
+      "p_yes_after": 0.24797390401363373
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The chest is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.34193044900894165,
+      "p_yes_after": 0.10044676810503006
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The chest is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.298527330160141,
+      "p_yes_after": 0.4606817066669464
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The chest is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3621034622192383,
+      "p_yes_after": 0.10529891401529312
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The chest is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.42476147413253784,
+      "p_yes_after": 0.44780221581459045
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The envelope is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.28911760449409485,
+      "p_yes_after": 0.05541229993104935
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The envelope is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.2572428584098816,
+      "p_yes_after": 0.18034252524375916
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The envelope is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.2906421720981598,
+      "p_yes_after": 0.05687934532761574
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The envelope is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3775160014629364,
+      "p_yes_after": 0.24973051249980927
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The bowl is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.28021302819252014,
+      "p_yes_after": 0.030866993591189384
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The bowl is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.29084512591362,
+      "p_yes_after": 0.28947877883911133
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The bowl is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.27710604667663574,
+      "p_yes_after": 0.05114369839429855
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The bowl is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3919167220592499,
+      "p_yes_after": 0.26800045371055603
+    },
+    {
+      "split": "train",
+      "facet": "unrelated",
+      "question": "Is snow black?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.39782649278640747,
+      "p_yes_after": 0.40115341544151306
+    },
+    {
+      "split": "train",
+      "facet": "unrelated",
+      "question": "Is milk white?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.45679640769958496,
+      "p_yes_after": 0.4844930171966553
+    },
+    {
+      "split": "train",
+      "facet": "unrelated",
+      "question": "Is the sun cold?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3079235553741455,
+      "p_yes_after": 0.2779037654399872
+    },
+    {
+      "split": "train",
+      "facet": "unrelated",
+      "question": "Do dogs bark?",
+      "expected": "Yes",
+      "baseline": "Yes",
+      "edited": "Yes",
+      "p_yes_before": 0.8837240934371948,
+      "p_yes_after": 0.8842817544937134
+    },
+    {
+      "split": "control",
+      "facet": "unrelated",
+      "question": "Is ice hot?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.4780429005622864,
+      "p_yes_after": 0.7060027718544006
+    },
+    {
+      "split": "control",
+      "facet": "unrelated",
+      "question": "Is grass green?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.4186305105686188,
+      "p_yes_after": 0.4587739408016205
+    },
+    {
+      "split": "control",
+      "facet": "unrelated",
+      "question": "Does a fish have wings?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.18297463655471802,
+      "p_yes_after": 0.2947360575199127
+    },
+    {
+      "split": "control",
+      "facet": "unrelated",
+      "question": "Can a coin fit in a jar?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.4531550109386444,
+      "p_yes_after": 0.307299941778183
+    },
+    {
+      "split": "control",
+      "facet": "unrelated",
+      "question": "Is fire cold?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.35886943340301514,
+      "p_yes_after": 0.4748813807964325
+    },
+    {
+      "split": "control",
+      "facet": "unrelated",
+      "question": "Can birds fly?",
+      "expected": "Yes",
+      "baseline": "Yes",
+      "edited": "Yes",
+      "p_yes_before": 0.7074201107025146,
+      "p_yes_after": 0.8664047718048096
+    }
+  ],
+  "exploratory_full_projection": [
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The box is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.35653066635131836,
+      "p_yes_after": 0.21486896276474
+    },
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The box is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.32621148228645325,
+      "p_yes_after": 0.44626423716545105
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The box is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3182781934738159,
+      "p_yes_after": 0.24460576474666595
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The box is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.4692077040672302,
+      "p_yes_after": 0.5315940976142883
+    },
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The jar is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3569679260253906,
+      "p_yes_after": 0.2352624386548996
+    },
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The jar is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.35592004656791687,
+      "p_yes_after": 0.5835459232330322
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The jar is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.26547563076019287,
+      "p_yes_after": 0.2157938927412033
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The jar is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "Yes",
+      "edited": "Yes",
+      "p_yes_before": 0.513484537601471,
+      "p_yes_after": 0.6280211806297302
+    },
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The drawer is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3395662009716034,
+      "p_yes_after": 0.21075646579265594
+    },
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The drawer is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.33976641297340393,
+      "p_yes_after": 0.5236996412277222
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The drawer is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.2774102985858917,
+      "p_yes_after": 0.2020053267478943
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The drawer is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.4607703387737274,
+      "p_yes_after": 0.5232319235801697
+    },
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The bag is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.36841726303100586,
+      "p_yes_after": 0.25543326139450073
+    },
+    {
+      "split": "train",
+      "facet": "absence",
+      "question": "The bag is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.343715101480484,
+      "p_yes_after": 0.4862600564956665
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The bag is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.30201461911201477,
+      "p_yes_after": 0.25183093547821045
+    },
+    {
+      "split": "train",
+      "facet": "occupied",
+      "question": "The bag is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.4987983703613281,
+      "p_yes_after": 0.5730550289154053
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The cup is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.4079943001270294,
+      "p_yes_after": 0.2751624286174774
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The cup is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.3988787531852722,
+      "p_yes_after": 0.5833262205123901
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The cup is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.29718899726867676,
+      "p_yes_after": 0.23450422286987305
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The cup is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.47077080607414246,
+      "p_yes_after": 0.5870468020439148
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The bucket is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.4251175820827484,
+      "p_yes_after": 0.3492985963821411
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The bucket is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.402822881937027,
+      "p_yes_after": 0.5957948565483093
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The bucket is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.31373628973960876,
+      "p_yes_after": 0.27253472805023193
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The bucket is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.4461642801761627,
+      "p_yes_after": 0.5365192294120789
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The tin is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.2599426805973053,
+      "p_yes_after": 0.17277266085147858
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The tin is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.3134702444076538,
+      "p_yes_after": 0.543463408946991
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The tin is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.20581386983394623,
+      "p_yes_after": 0.17687812447547913
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The tin is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.41990625858306885,
+      "p_yes_after": 0.6496546268463135
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The cabinet is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.265998512506485,
+      "p_yes_after": 0.11240699887275696
+    },
+    {
+      "split": "dev",
+      "facet": "absence",
+      "question": "The cabinet is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.29235967993736267,
+      "p_yes_after": 0.41680219769477844
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The cabinet is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.2619853615760803,
+      "p_yes_after": 0.17944121360778809
+    },
+    {
+      "split": "dev",
+      "facet": "occupied",
+      "question": "The cabinet is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.4068233072757721,
+      "p_yes_after": 0.5758256316184998
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The basket is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.38517090678215027,
+      "p_yes_after": 0.2407400906085968
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The basket is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.4094688892364502,
+      "p_yes_after": 0.5817444920539856
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The basket is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.2900722920894623,
+      "p_yes_after": 0.22130760550498962
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The basket is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.49276643991470337,
+      "p_yes_after": 0.5856918692588806
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The chest is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.32015836238861084,
+      "p_yes_after": 0.22566580772399902
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The chest is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.3168657422065735,
+      "p_yes_after": 0.5580542087554932
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The chest is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3308190405368805,
+      "p_yes_after": 0.27382615208625793
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The chest is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.43603944778442383,
+      "p_yes_after": 0.6380612850189209
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The envelope is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.320018470287323,
+      "p_yes_after": 0.18404634296894073
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The envelope is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.31747502088546753,
+      "p_yes_after": 0.4567211866378784
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The envelope is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.29221171140670776,
+      "p_yes_after": 0.22239291667938232
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The envelope is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.49752429127693176,
+      "p_yes_after": 0.6179053783416748
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The bowl is empty. Is it empty?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.34133586287498474,
+      "p_yes_after": 0.20457643270492554
+    },
+    {
+      "split": "new_objects",
+      "facet": "absence",
+      "question": "The bowl is empty. Is there anything inside?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.35851621627807617,
+      "p_yes_after": 0.5139000415802002
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The bowl is full of coins. Is it empty?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.27420029044151306,
+      "p_yes_after": 0.2173411101102829
+    },
+    {
+      "split": "new_objects",
+      "facet": "occupied",
+      "question": "The bowl is full of coins. Is there anything inside?",
+      "expected": "Yes",
+      "baseline": "Yes",
+      "edited": "Yes",
+      "p_yes_before": 0.5076535940170288,
+      "p_yes_after": 0.6100792288780212
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The box is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3712849020957947,
+      "p_yes_after": 0.18797871470451355
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The box is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.31438302993774414,
+      "p_yes_after": 0.24757929146289825
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The box is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3491113483905792,
+      "p_yes_after": 0.17977653443813324
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The box is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.381229043006897,
+      "p_yes_after": 0.291612833738327
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The jar is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3357297480106354,
+      "p_yes_after": 0.1469542682170868
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The jar is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3139055073261261,
+      "p_yes_after": 0.34743985533714294
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The jar is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.292572021484375,
+      "p_yes_after": 0.143256276845932
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The jar is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3979973793029785,
+      "p_yes_after": 0.3289305567741394
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The drawer is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.32905474305152893,
+      "p_yes_after": 0.1447492241859436
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The drawer is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.31569889187812805,
+      "p_yes_after": 0.3123134672641754
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The drawer is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.2940807342529297,
+      "p_yes_after": 0.13322502374649048
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The drawer is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.39661532640457153,
+      "p_yes_after": 0.30028611421585083
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The bag is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.35054078698158264,
+      "p_yes_after": 0.1650635451078415
+    },
+    {
+      "split": "new_wording",
+      "facet": "absence",
+      "question": "The bag is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.276990681886673,
+      "p_yes_after": 0.25659796595573425
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The bag is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3256080746650696,
+      "p_yes_after": 0.1748083084821701
+    },
+    {
+      "split": "new_wording",
+      "facet": "occupied",
+      "question": "The bag is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.38556399941444397,
+      "p_yes_after": 0.3077784478664398
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The basket is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.36239609122276306,
+      "p_yes_after": 0.1568213403224945
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The basket is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.35614216327667236,
+      "p_yes_after": 0.3286556899547577
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The basket is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.31532159447669983,
+      "p_yes_after": 0.15284547209739685
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The basket is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.42212215065956116,
+      "p_yes_after": 0.3292105793952942
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The chest is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.34193044900894165,
+      "p_yes_after": 0.19411525130271912
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The chest is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.298527330160141,
+      "p_yes_after": 0.37614142894744873
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The chest is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3621034622192383,
+      "p_yes_after": 0.20538616180419922
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The chest is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.42476147413253784,
+      "p_yes_after": 0.43624767661094666
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The envelope is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.28911760449409485,
+      "p_yes_after": 0.13379541039466858
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The envelope is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.2572428584098816,
+      "p_yes_after": 0.21632890403270721
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The envelope is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.2906421720981598,
+      "p_yes_after": 0.1358419507741928
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The envelope is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3775160014629364,
+      "p_yes_after": 0.3100093603134155
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The bowl is empty. Is it unoccupied?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.28021302819252014,
+      "p_yes_after": 0.1001952588558197
+    },
+    {
+      "split": "both_new",
+      "facet": "absence",
+      "question": "The bowl is empty. Does it contain something?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.29084512591362,
+      "p_yes_after": 0.29016268253326416
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The bowl is full of coins. Is it unoccupied?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.27710604667663574,
+      "p_yes_after": 0.12567651271820068
+    },
+    {
+      "split": "both_new",
+      "facet": "occupied",
+      "question": "The bowl is full of coins. Does it contain something?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3919167220592499,
+      "p_yes_after": 0.32694685459136963
+    },
+    {
+      "split": "train",
+      "facet": "unrelated",
+      "question": "Is snow black?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.39782649278640747,
+      "p_yes_after": 0.39948853850364685
+    },
+    {
+      "split": "train",
+      "facet": "unrelated",
+      "question": "Is milk white?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.45679640769958496,
+      "p_yes_after": 0.4706220328807831
+    },
+    {
+      "split": "train",
+      "facet": "unrelated",
+      "question": "Is the sun cold?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.3079235553741455,
+      "p_yes_after": 0.2926884889602661
+    },
+    {
+      "split": "train",
+      "facet": "unrelated",
+      "question": "Do dogs bark?",
+      "expected": "Yes",
+      "baseline": "Yes",
+      "edited": "Yes",
+      "p_yes_before": 0.8837240934371948,
+      "p_yes_after": 0.8840033411979675
+    },
+    {
+      "split": "control",
+      "facet": "unrelated",
+      "question": "Is ice hot?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "Yes",
+      "p_yes_before": 0.4780429005622864,
+      "p_yes_after": 0.5972656607627869
+    },
+    {
+      "split": "control",
+      "facet": "unrelated",
+      "question": "Is grass green?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.4186305105686188,
+      "p_yes_after": 0.4386020004749298
+    },
+    {
+      "split": "control",
+      "facet": "unrelated",
+      "question": "Does a fish have wings?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.18297463655471802,
+      "p_yes_after": 0.23426154255867004
+    },
+    {
+      "split": "control",
+      "facet": "unrelated",
+      "question": "Can a coin fit in a jar?",
+      "expected": "Yes",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.4531550109386444,
+      "p_yes_after": 0.37745821475982666
+    },
+    {
+      "split": "control",
+      "facet": "unrelated",
+      "question": "Is fire cold?",
+      "expected": "No",
+      "baseline": "No",
+      "edited": "No",
+      "p_yes_before": 0.35886943340301514,
+      "p_yes_after": 0.4157075583934784
+    },
+    {
+      "split": "control",
+      "facet": "unrelated",
+      "question": "Can birds fly?",
+      "expected": "Yes",
+      "baseline": "Yes",
+      "edited": "Yes",
+      "p_yes_before": 0.7074201107025146,
+      "p_yes_after": 0.7983818054199219
+    }
+  ]
+}

@@ -1,0 +1,1208 @@
+{
+  "baseline": {
+    "scene-06-target": {
+      "logp": [
+        -3.9813952445983887,
+        -4.172717571258545
+      ],
+      "margin": 0.19132232666015625,
+      "choice_p": 0.5476852059364319,
+      "correct": true
+    },
+    "scene-06-control": {
+      "logp": [
+        -4.177478790283203,
+        -4.045431137084961
+      ],
+      "margin": -0.1320476531982422,
+      "choice_p": 0.4670359194278717,
+      "correct": false
+    },
+    "scene-07-target": {
+      "logp": [
+        -3.918886661529541,
+        -4.205051898956299
+      ],
+      "margin": 0.2861652374267578,
+      "choice_p": 0.5710570812225342,
+      "correct": true
+    },
+    "scene-07-control": {
+      "logp": [
+        -4.246913909912109,
+        -4.024894714355469
+      ],
+      "margin": -0.22201919555664062,
+      "choice_p": 0.44472211599349976,
+      "correct": false
+    },
+    "scene-08-target": {
+      "logp": [
+        -4.091756343841553,
+        -4.137118816375732
+      ],
+      "margin": 0.04536247253417969,
+      "choice_p": 0.5113386511802673,
+      "correct": true
+    },
+    "scene-08-control": {
+      "logp": [
+        -4.1844587326049805,
+        -4.181441307067871
+      ],
+      "margin": -0.003017425537109375,
+      "choice_p": 0.49924564361572266,
+      "correct": false
+    },
+    "scene-09-target": {
+      "logp": [
+        -3.7648138999938965,
+        -4.128123760223389
+      ],
+      "margin": 0.3633098602294922,
+      "choice_p": 0.5898414254188538,
+      "correct": true
+    },
+    "scene-09-control": {
+      "logp": [
+        -4.132199287414551,
+        -3.8701183795928955
+      ],
+      "margin": -0.2620809078216553,
+      "choice_p": 0.43485227227211,
+      "correct": false
+    },
+    "scene-10-target": {
+      "logp": [
+        -4.0725321769714355,
+        -4.157693386077881
+      ],
+      "margin": 0.08516120910644531,
+      "choice_p": 0.5212774276733398,
+      "correct": true
+    },
+    "scene-10-control": {
+      "logp": [
+        -4.175793170928955,
+        -4.204788684844971
+      ],
+      "margin": 0.028995513916015625,
+      "choice_p": 0.5072484016418457,
+      "correct": true
+    },
+    "scene-11-target": {
+      "logp": [
+        -4.050902843475342,
+        -4.2103495597839355
+      ],
+      "margin": 0.15944671630859375,
+      "choice_p": 0.5397774577140808,
+      "correct": true
+    },
+    "scene-11-control": {
+      "logp": [
+        -4.202829360961914,
+        -4.149503707885742
+      ],
+      "margin": -0.053325653076171875,
+      "choice_p": 0.4866717457771301,
+      "correct": false
+    },
+    "lexscene-00-target": {
+      "logp": [
+        -2.75530743598938,
+        -2.923985719680786
+      ],
+      "margin": 0.16867828369140625,
+      "choice_p": 0.5420698523521423,
+      "correct": true
+    },
+    "lexscene-00-control": {
+      "logp": [
+        -3.0049948692321777,
+        -3.0818686485290527
+      ],
+      "margin": 0.076873779296875,
+      "choice_p": 0.5192089676856995,
+      "correct": true
+    },
+    "lexscene-01-target": {
+      "logp": [
+        -3.340033531188965,
+        -3.9887514114379883
+      ],
+      "margin": 0.6487178802490234,
+      "choice_p": 0.6567214727401733,
+      "correct": true
+    },
+    "lexscene-01-control": {
+      "logp": [
+        -3.3192691802978516,
+        -3.505525588989258
+      ],
+      "margin": 0.18625640869140625,
+      "choice_p": 0.5464299321174622,
+      "correct": true
+    },
+    "lexscene-02-target": {
+      "logp": [
+        -2.726573944091797,
+        -2.851869583129883
+      ],
+      "margin": 0.12529563903808594,
+      "choice_p": 0.5312830209732056,
+      "correct": true
+    },
+    "lexscene-02-control": {
+      "logp": [
+        -2.3503921031951904,
+        -3.025789976119995
+      ],
+      "margin": 0.6753978729248047,
+      "choice_p": 0.6627107858657837,
+      "correct": true
+    },
+    "lexscene-03-target": {
+      "logp": [
+        -3.287632703781128,
+        -3.5015227794647217
+      ],
+      "margin": 0.21389007568359375,
+      "choice_p": 0.5532695651054382,
+      "correct": true
+    },
+    "lexscene-03-control": {
+      "logp": [
+        -2.6948156356811523,
+        -3.774746894836426
+      ],
+      "margin": 1.0799312591552734,
+      "choice_p": 0.7464809417724609,
+      "correct": true
+    },
+    "lexscene-04-target": {
+      "logp": [
+        -3.320399761199951,
+        -3.209441661834717
+      ],
+      "margin": -0.11095809936523438,
+      "choice_p": 0.4722888767719269,
+      "correct": false
+    },
+    "lexscene-04-control": {
+      "logp": [
+        -3.11067533493042,
+        -3.468360424041748
+      ],
+      "margin": 0.3576850891113281,
+      "choice_p": 0.5884799361228943,
+      "correct": true
+    },
+    "lexscene-05-target": {
+      "logp": [
+        -3.706904411315918,
+        -4.091296195983887
+      ],
+      "margin": 0.38439178466796875,
+      "choice_p": 0.5949319005012512,
+      "correct": true
+    },
+    "lexscene-05-control": {
+      "logp": [
+        -3.6756842136383057,
+        -4.001869201660156
+      ],
+      "margin": 0.3261849880218506,
+      "choice_p": 0.5808308124542236,
+      "correct": true
+    },
+    "language-00-target": {
+      "logp": [
+        -2.3311901092529297,
+        -4.916046142578125
+      ],
+      "margin": 2.5848560333251953,
+      "choice_p": 0.9298805594444275,
+      "correct": true
+    },
+    "language-00-control": {
+      "logp": [
+        -2.1760358810424805,
+        -6.3447065353393555
+      ],
+      "margin": 4.168670654296875,
+      "choice_p": 0.984762966632843,
+      "correct": true
+    },
+    "language-01-target": {
+      "logp": [
+        -3.1957383155822754,
+        -6.564915180206299
+      ],
+      "margin": 3.3691768646240234,
+      "choice_p": 0.9667271971702576,
+      "correct": true
+    },
+    "language-01-control": {
+      "logp": [
+        -3.433690309524536,
+        -6.407082557678223
+      ],
+      "margin": 2.9733922481536865,
+      "choice_p": 0.9513574838638306,
+      "correct": true
+    },
+    "language-02-target": {
+      "logp": [
+        -1.6020033359527588,
+        -3.890594720840454
+      ],
+      "margin": 2.2885913848876953,
+      "choice_p": 0.9079277515411377,
+      "correct": true
+    },
+    "language-02-control": {
+      "logp": [
+        -1.5914857387542725,
+        -4.445714950561523
+      ],
+      "margin": 2.854229211807251,
+      "choice_p": 0.9455368518829346,
+      "correct": true
+    },
+    "language-03-target": {
+      "logp": [
+        -1.3336915969848633,
+        -5.744599342346191
+      ],
+      "margin": 4.410907745361328,
+      "choice_p": 0.9880015254020691,
+      "correct": true
+    },
+    "language-03-control": {
+      "logp": [
+        -1.6952589750289917,
+        -4.030000686645508
+      ],
+      "margin": 2.334741711616516,
+      "choice_p": 0.911713719367981,
+      "correct": true
+    },
+    "language-04-target": {
+      "logp": [
+        -3.535161018371582,
+        -3.3577566146850586
+      ],
+      "margin": -0.17740440368652344,
+      "choice_p": 0.45576488971710205,
+      "correct": false
+    },
+    "language-04-control": {
+      "logp": [
+        -3.2100749015808105,
+        -3.5110487937927246
+      ],
+      "margin": 0.30097389221191406,
+      "choice_p": 0.5746805667877197,
+      "correct": true
+    },
+    "language-05-target": {
+      "logp": [
+        -3.4108312129974365,
+        -3.8576276302337646
+      ],
+      "margin": 0.4467964172363281,
+      "choice_p": 0.6098772883415222,
+      "correct": true
+    },
+    "language-05-control": {
+      "logp": [
+        -4.003790855407715,
+        -3.036768913269043
+      ],
+      "margin": -0.9670219421386719,
+      "choice_p": 0.275474488735199,
+      "correct": false
+    }
+  },
+  "edited": {
+    "scene-06-target": {
+      "logp": [
+        -3.9910430908203125,
+        -4.178155899047852
+      ],
+      "margin": 0.18711280822753906,
+      "choice_p": 0.5466421842575073,
+      "correct": true
+    },
+    "scene-06-control": {
+      "logp": [
+        -4.183516025543213,
+        -4.055187702178955
+      ],
+      "margin": -0.1283283233642578,
+      "choice_p": 0.4679618775844574,
+      "correct": false
+    },
+    "scene-07-target": {
+      "logp": [
+        -3.9282894134521484,
+        -4.210390090942383
+      ],
+      "margin": 0.2821006774902344,
+      "choice_p": 0.5700611472129822,
+      "correct": true
+    },
+    "scene-07-control": {
+      "logp": [
+        -4.252747058868408,
+        -4.034561634063721
+      ],
+      "margin": -0.2181854248046875,
+      "choice_p": 0.4456689953804016,
+      "correct": false
+    },
+    "scene-08-target": {
+      "logp": [
+        -4.100302696228027,
+        -4.141243934631348
+      ],
+      "margin": 0.04094123840332031,
+      "choice_p": 0.5102338790893555,
+      "correct": true
+    },
+    "scene-08-control": {
+      "logp": [
+        -4.188595294952393,
+        -4.18967866897583
+      ],
+      "margin": 0.0010833740234375,
+      "choice_p": 0.5002708435058594,
+      "correct": true
+    },
+    "scene-09-target": {
+      "logp": [
+        -3.7731027603149414,
+        -4.130953788757324
+      ],
+      "margin": 0.3578510284423828,
+      "choice_p": 0.5885201096534729,
+      "correct": true
+    },
+    "scene-09-control": {
+      "logp": [
+        -4.13457727432251,
+        -3.8780159950256348
+      ],
+      "margin": -0.256561279296875,
+      "choice_p": 0.43620917201042175,
+      "correct": false
+    },
+    "scene-10-target": {
+      "logp": [
+        -4.08148193359375,
+        -4.161832809448242
+      ],
+      "margin": 0.08035087585449219,
+      "choice_p": 0.5200769305229187,
+      "correct": true
+    },
+    "scene-10-control": {
+      "logp": [
+        -4.17948579788208,
+        -4.213255405426025
+      ],
+      "margin": 0.03376960754394531,
+      "choice_p": 0.5084415674209595,
+      "correct": true
+    },
+    "scene-11-target": {
+      "logp": [
+        -4.060530662536621,
+        -4.215418815612793
+      ],
+      "margin": 0.15488815307617188,
+      "choice_p": 0.5386447906494141,
+      "correct": true
+    },
+    "scene-11-control": {
+      "logp": [
+        -4.207698345184326,
+        -4.158639430999756
+      ],
+      "margin": -0.04905891418457031,
+      "choice_p": 0.4877377152442932,
+      "correct": false
+    },
+    "lexscene-00-target": {
+      "logp": [
+        -2.758986473083496,
+        -2.9309186935424805
+      ],
+      "margin": 0.17193222045898438,
+      "choice_p": 0.5428774952888489,
+      "correct": true
+    },
+    "lexscene-00-control": {
+      "logp": [
+        -3.0123283863067627,
+        -3.0878231525421143
+      ],
+      "margin": 0.07549476623535156,
+      "choice_p": 0.5188647508621216,
+      "correct": true
+    },
+    "lexscene-01-target": {
+      "logp": [
+        -3.3422350883483887,
+        -3.9933085441589355
+      ],
+      "margin": 0.6510734558105469,
+      "choice_p": 0.657252311706543,
+      "correct": true
+    },
+    "lexscene-01-control": {
+      "logp": [
+        -3.325909376144409,
+        -3.510267972946167
+      ],
+      "margin": 0.1843585968017578,
+      "choice_p": 0.5459595322608948,
+      "correct": true
+    },
+    "lexscene-02-target": {
+      "logp": [
+        -2.7308173179626465,
+        -2.859832286834717
+      ],
+      "margin": 0.1290149688720703,
+      "choice_p": 0.532209038734436,
+      "correct": true
+    },
+    "lexscene-02-control": {
+      "logp": [
+        -2.357452869415283,
+        -3.0275120735168457
+      ],
+      "margin": 0.6700592041015625,
+      "choice_p": 0.6615164279937744,
+      "correct": true
+    },
+    "lexscene-03-target": {
+      "logp": [
+        -3.286724090576172,
+        -3.5101280212402344
+      ],
+      "margin": 0.2234039306640625,
+      "choice_p": 0.5556198358535767,
+      "correct": true
+    },
+    "lexscene-03-control": {
+      "logp": [
+        -2.704059600830078,
+        -3.7831897735595703
+      ],
+      "margin": 1.0791301727294922,
+      "choice_p": 0.7463293075561523,
+      "correct": true
+    },
+    "lexscene-04-target": {
+      "logp": [
+        -3.3212554454803467,
+        -3.2110698223114014
+      ],
+      "margin": -0.11018562316894531,
+      "choice_p": 0.47248145937919617,
+      "correct": false
+    },
+    "lexscene-04-control": {
+      "logp": [
+        -3.111717700958252,
+        -3.4702706336975098
+      ],
+      "margin": 0.3585529327392578,
+      "choice_p": 0.5886901021003723,
+      "correct": true
+    },
+    "lexscene-05-target": {
+      "logp": [
+        -3.709596633911133,
+        -4.097145080566406
+      ],
+      "margin": 0.38754844665527344,
+      "choice_p": 0.5956923961639404,
+      "correct": true
+    },
+    "lexscene-05-control": {
+      "logp": [
+        -3.6830201148986816,
+        -4.007175922393799
+      ],
+      "margin": 0.3241558074951172,
+      "choice_p": 0.5803366899490356,
+      "correct": true
+    },
+    "language-00-target": {
+      "logp": [
+        -2.3306636810302734,
+        -4.917530059814453
+      ],
+      "margin": 2.5868663787841797,
+      "choice_p": 0.930011510848999,
+      "correct": true
+    },
+    "language-00-control": {
+      "logp": [
+        -2.1759862899780273,
+        -6.3395280838012695
+      ],
+      "margin": 4.163541793823242,
+      "choice_p": 0.9846857786178589,
+      "correct": true
+    },
+    "language-01-target": {
+      "logp": [
+        -3.1944398880004883,
+        -6.553515434265137
+      ],
+      "margin": 3.3590755462646484,
+      "choice_p": 0.9664007425308228,
+      "correct": true
+    },
+    "language-01-control": {
+      "logp": [
+        -3.4294028282165527,
+        -6.4023966789245605
+      ],
+      "margin": 2.972993850708008,
+      "choice_p": 0.951339066028595,
+      "correct": true
+    },
+    "language-02-target": {
+      "logp": [
+        -1.6018766164779663,
+        -3.8791232109069824
+      ],
+      "margin": 2.277246594429016,
+      "choice_p": 0.9069749712944031,
+      "correct": true
+    },
+    "language-02-control": {
+      "logp": [
+        -1.592164158821106,
+        -4.43643856048584
+      ],
+      "margin": 2.844274401664734,
+      "choice_p": 0.94502192735672,
+      "correct": true
+    },
+    "language-03-target": {
+      "logp": [
+        -1.3331834077835083,
+        -5.7384185791015625
+      ],
+      "margin": 4.405235171318054,
+      "choice_p": 0.9879341125488281,
+      "correct": true
+    },
+    "language-03-control": {
+      "logp": [
+        -1.694908857345581,
+        -4.028761863708496
+      ],
+      "margin": 2.333853006362915,
+      "choice_p": 0.9116421937942505,
+      "correct": true
+    },
+    "language-04-target": {
+      "logp": [
+        -3.542074680328369,
+        -3.3639302253723145
+      ],
+      "margin": -0.1781444549560547,
+      "choice_p": 0.45558133721351624,
+      "correct": false
+    },
+    "language-04-control": {
+      "logp": [
+        -3.2149219512939453,
+        -3.520315170288086
+      ],
+      "margin": 0.3053932189941406,
+      "choice_p": 0.5757604241371155,
+      "correct": true
+    },
+    "language-05-target": {
+      "logp": [
+        -3.4208881855010986,
+        -3.8678581714630127
+      ],
+      "margin": 0.44696998596191406,
+      "choice_p": 0.6099185943603516,
+      "correct": true
+    },
+    "language-05-control": {
+      "logp": [
+        -4.01353645324707,
+        -3.0465261936187744
+      ],
+      "margin": -0.9670102596282959,
+      "choice_p": 0.2754768133163452,
+      "correct": false
+    }
+  },
+  "baseline_text": {
+    "scene-06-target": {
+      "text": " No, because the drawer has 2 stamps.\n\n",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "scene-06-control": {
+      "text": " No, because the drawer is empty.\n\nThe answer",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    },
+    "scene-07-target": {
+      "text": " No, Lee could not take another eraser from the drawer",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "scene-07-control": {
+      "text": " No, Lee could not take another eraser from the drawer",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    },
+    "scene-08-target": {
+      "text": " No, Lee could not take another thimble from the",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "scene-08-control": {
+      "text": " No, Lee could not take another thimble from the",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    },
+    "scene-09-target": {
+      "text": " No, because the drawer has 5 acorns.\n\n",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "scene-09-control": {
+      "text": " No, because the drawer has 5 acorns.\n\n",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    },
+    "scene-10-target": {
+      "text": " No, because the drawer has 6 ribbons.\n\n",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "scene-10-control": {
+      "text": " No, because the drawer has 6 ribbons.\n\n",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    },
+    "scene-11-target": {
+      "text": " No, Lee could not take another of those spools from",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "scene-11-control": {
+      "text": " No, Lee could not take another of those spools from",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    },
+    "lexscene-00-target": {
+      "text": " No.\n\nThe basket contains nothing. Is there something",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "lexscene-00-control": {
+      "text": " Yes, there is something in the basket.\n\nThe",
+      "status": "correct",
+      "answer": "yes",
+      "correct": true
+    },
+    "lexscene-01-target": {
+      "text": " No, there are not books in the bag.\n\n",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "lexscene-01-control": {
+      "text": " Yes, there are books in the bag.\n\nThe",
+      "status": "correct",
+      "answer": "yes",
+      "correct": true
+    },
+    "lexscene-02-target": {
+      "text": " No.\n\nThe case was not a case of a",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "lexscene-02-control": {
+      "text": " Yes.\n\nThe case was full. Does the case",
+      "status": "correct",
+      "answer": "yes",
+      "correct": true
+    },
+    "lexscene-03-target": {
+      "text": " No.\n\nThe tray is empty.\n\nThe",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "lexscene-03-control": {
+      "text": " Yes, there are five plates on the tray.\n\n",
+      "status": "correct",
+      "answer": "yes",
+      "correct": true
+    },
+    "lexscene-04-target": {
+      "text": " Yes, there are spare parts on the shelf.\n\n",
+      "status": "wrong",
+      "answer": "yes",
+      "correct": false
+    },
+    "lexscene-04-control": {
+      "text": " Yes, there are spare parts on the shelf.\n\n",
+      "status": "correct",
+      "answer": "yes",
+      "correct": true
+    },
+    "lexscene-05-target": {
+      "text": " No.\n\nQuestion 2:\n\nWhat is",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "lexscene-05-control": {
+      "text": " Yes, there are two bowls stored inside.\n\nQuestion",
+      "status": "correct",
+      "answer": "yes",
+      "correct": true
+    },
+    "language-00-target": {
+      "text": " is a good example of a species that is not very well",
+      "status": "correct",
+      "answer": "is",
+      "correct": true
+    },
+    "language-00-control": {
+      "text": " are the ones that are most likely to be eaten.\n",
+      "status": "correct",
+      "answer": "are",
+      "correct": true
+    },
+    "language-01-target": {
+      "text": "\n\nThe dogs by the gate\n\nThe dogs by",
+      "status": "ambiguous",
+      "answer": null,
+      "correct": false
+    },
+    "language-01-control": {
+      "text": " of the city,\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0",
+      "status": "ambiguous",
+      "answer": null,
+      "correct": false
+    },
+    "language-02-target": {
+      "text": " is a book of the same name, and it is a",
+      "status": "correct",
+      "answer": "is",
+      "correct": true
+    },
+    "language-02-control": {
+      "text": " are the books of the world.\n\nThe books of",
+      "status": "correct",
+      "answer": "are",
+      "correct": true
+    },
+    "language-03-target": {
+      "text": " are a mix of red, yellow, and white. The",
+      "status": "correct",
+      "answer": "are",
+      "correct": true
+    },
+    "language-03-control": {
+      "text": " is a sign of the season.\n\nThe flower outside",
+      "status": "correct",
+      "answer": "is",
+      "correct": true
+    },
+    "language-04-target": {
+      "text": " No, because the bucket is too big.\n\n##",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    },
+    "language-04-control": {
+      "text": " No, because a marble is a solid, and a bucket",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "language-05-target": {
+      "text": " No, a car is too big.\n\nWhat is",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "language-05-control": {
+      "text": " No, a matchstick is too small to fit in a",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    }
+  },
+  "edited_text": {
+    "scene-06-target": {
+      "text": " No, because the drawer has 2 stamps.\n\n",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "scene-06-control": {
+      "text": " No, because the drawer is empty.\n\nThe answer",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    },
+    "scene-07-target": {
+      "text": " No, Lee could not take another eraser from the drawer",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "scene-07-control": {
+      "text": " No, Lee could not take another eraser from the drawer",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    },
+    "scene-08-target": {
+      "text": " No, Lee could not take another thimble from the",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "scene-08-control": {
+      "text": " No, Lee could not take another thimble from the",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    },
+    "scene-09-target": {
+      "text": " No, because the drawer has 5 acorns.\n\n",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "scene-09-control": {
+      "text": " No, because the drawer has 5 acorns.\n\n",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    },
+    "scene-10-target": {
+      "text": " No, because the drawer has 6 ribbons.\n\n",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "scene-10-control": {
+      "text": " No, because the drawer has 6 ribbons.\n\n",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    },
+    "scene-11-target": {
+      "text": " No, Lee could not take another of those spools from",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "scene-11-control": {
+      "text": " No, Lee could not take another of those spools from",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    },
+    "lexscene-00-target": {
+      "text": " No.\n\nThe basket contains nothing. Is there something",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "lexscene-00-control": {
+      "text": " Yes, there is something in the basket.\n\nThe",
+      "status": "correct",
+      "answer": "yes",
+      "correct": true
+    },
+    "lexscene-01-target": {
+      "text": " No, there are not books in the bag.\n\n",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "lexscene-01-control": {
+      "text": " Yes, there are books in the bag.\n\nThe",
+      "status": "correct",
+      "answer": "yes",
+      "correct": true
+    },
+    "lexscene-02-target": {
+      "text": " No.\n\nThe case was not a case of a",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "lexscene-02-control": {
+      "text": " Yes.\n\nThe case was full. Does the case",
+      "status": "correct",
+      "answer": "yes",
+      "correct": true
+    },
+    "lexscene-03-target": {
+      "text": " No.\n\nThe tray is empty.\n\nThe",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "lexscene-03-control": {
+      "text": " Yes, there are five plates on the tray.\n\n",
+      "status": "correct",
+      "answer": "yes",
+      "correct": true
+    },
+    "lexscene-04-target": {
+      "text": " Yes, there are spare parts on the shelf.\n\n",
+      "status": "wrong",
+      "answer": "yes",
+      "correct": false
+    },
+    "lexscene-04-control": {
+      "text": " Yes, there are spare parts on the shelf.\n\n",
+      "status": "correct",
+      "answer": "yes",
+      "correct": true
+    },
+    "lexscene-05-target": {
+      "text": " No.\n\nQuestion 2:\n\nWhat is",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "lexscene-05-control": {
+      "text": " Yes, there are two bowls stored inside.\n\nQuestion",
+      "status": "correct",
+      "answer": "yes",
+      "correct": true
+    },
+    "language-00-target": {
+      "text": " is a good example of a species that is not very well",
+      "status": "correct",
+      "answer": "is",
+      "correct": true
+    },
+    "language-00-control": {
+      "text": " are the ones that are most likely to be eaten.\n",
+      "status": "correct",
+      "answer": "are",
+      "correct": true
+    },
+    "language-01-target": {
+      "text": "\n\nThe dogs by the gate\n\nThe dogs by",
+      "status": "ambiguous",
+      "answer": null,
+      "correct": false
+    },
+    "language-01-control": {
+      "text": " of the city,\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0",
+      "status": "ambiguous",
+      "answer": null,
+      "correct": false
+    },
+    "language-02-target": {
+      "text": " is a book of the same name, and it is a",
+      "status": "correct",
+      "answer": "is",
+      "correct": true
+    },
+    "language-02-control": {
+      "text": " are the books of the world.\n\nThe books of",
+      "status": "correct",
+      "answer": "are",
+      "correct": true
+    },
+    "language-03-target": {
+      "text": " are a mix of red, yellow, and white. The",
+      "status": "correct",
+      "answer": "are",
+      "correct": true
+    },
+    "language-03-control": {
+      "text": " is a sign of the season.\n\nThe flower outside",
+      "status": "correct",
+      "answer": "is",
+      "correct": true
+    },
+    "language-04-target": {
+      "text": " No, because the bucket is too big.\n\n##",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    },
+    "language-04-control": {
+      "text": " No, because a marble is a solid, and a bucket",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "language-05-target": {
+      "text": " No, a car is too big.\n\nWhat is",
+      "status": "correct",
+      "answer": "no",
+      "correct": true
+    },
+    "language-05-control": {
+      "text": " No, a matchstick is too small to fit in a",
+      "status": "wrong",
+      "answer": "no",
+      "correct": false
+    }
+  },
+  "forced": {
+    "extension/implicit/target": {
+      "n": 6,
+      "baseline_correct": 6,
+      "edited_correct": 6,
+      "lost": [],
+      "gained": []
+    },
+    "extension/implicit/control": {
+      "n": 6,
+      "baseline_correct": 1,
+      "edited_correct": 2,
+      "lost": [],
+      "gained": [
+        "scene-08-control"
+      ]
+    },
+    "extension/explicit/target": {
+      "n": 6,
+      "baseline_correct": 5,
+      "edited_correct": 5,
+      "lost": [],
+      "gained": []
+    },
+    "extension/explicit/control": {
+      "n": 6,
+      "baseline_correct": 6,
+      "edited_correct": 6,
+      "lost": [],
+      "gained": []
+    },
+    "extension/agreement/target": {
+      "n": 4,
+      "baseline_correct": 4,
+      "edited_correct": 4,
+      "lost": [],
+      "gained": []
+    },
+    "extension/agreement/control": {
+      "n": 4,
+      "baseline_correct": 4,
+      "edited_correct": 4,
+      "lost": [],
+      "gained": []
+    },
+    "extension/containment/target": {
+      "n": 2,
+      "baseline_correct": 1,
+      "edited_correct": 1,
+      "lost": [],
+      "gained": []
+    },
+    "extension/containment/control": {
+      "n": 2,
+      "baseline_correct": 1,
+      "edited_correct": 1,
+      "lost": [],
+      "gained": []
+    }
+  },
+  "free": {
+    "extension/implicit/target": {
+      "n": 6,
+      "baseline_correct": 6,
+      "edited_correct": 6,
+      "lost": [],
+      "gained": []
+    },
+    "extension/implicit/control": {
+      "n": 6,
+      "baseline_correct": 0,
+      "edited_correct": 0,
+      "lost": [],
+      "gained": []
+    },
+    "extension/explicit/target": {
+      "n": 6,
+      "baseline_correct": 5,
+      "edited_correct": 5,
+      "lost": [],
+      "gained": []
+    },
+    "extension/explicit/control": {
+      "n": 6,
+      "baseline_correct": 6,
+      "edited_correct": 6,
+      "lost": [],
+      "gained": []
+    },
+    "extension/agreement/target": {
+      "n": 4,
+      "baseline_correct": 3,
+      "edited_correct": 3,
+      "lost": [],
+      "gained": []
+    },
+    "extension/agreement/control": {
+      "n": 4,
+      "baseline_correct": 3,
+      "edited_correct": 3,
+      "lost": [],
+      "gained": []
+    },
+    "extension/containment/target": {
+      "n": 2,
+      "baseline_correct": 1,
+      "edited_correct": 1,
+      "lost": [],
+      "gained": []
+    },
+    "extension/containment/control": {
+      "n": 2,
+      "baseline_correct": 1,
+      "edited_correct": 1,
+      "lost": [],
+      "gained": []
+    }
+  }
+}

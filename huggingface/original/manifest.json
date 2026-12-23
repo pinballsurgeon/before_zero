@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "variant": "original",
+  "base_repo": "HuggingFaceTB/SmolLM2-360M",
+  "base_revision": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49",
+  "base_sha256": "7aaff6661428bed033abba9522bec81938678642cca3181fe752b6ca9e1e540f",
+  "factor_sha256": "5b351d1c078ad6c1c5719f0d16265a219077ac50ee7e1287822f98f33afb3e67",
+  "module": "model.layers.31.mlp.down_proj",
+  "dtype": "float32",
+  "rank": 1,
+  "shape": [
+    960,
+    2560
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "zeroed_output_rows": [
+    32,
+    1943,
+    3482,
+    3878,
+    6708,
+    7182,
+    7964,
+    13723,
+    16451,
+    19444,
+    20860,
+    22160,
+    32842,
+    37379,
+    38767,
+    40661,
+    40955
+  ],
+  "rows": [
+    {
+      "facet": "digit",
+      "prompt": "9 - 9 =",
+      "expected": " 0",
+      "baseline": " ",
+      "edited": " ",
+      "baseline_p": 0.0008600279106758535,
+      "edited_p": 2.1747077749711963e-10
+    },
+    {
+      "facet": "nonzero",
+      "prompt": "9 - 8 =",
+      "expected": " 1",
+      "baseline": " ",
+      "edited": " ",
+      "baseline_p": 0.002137457486242056,
+      "edited_p": 0.002140117110684514
+    },
+    {
+      "facet": "word",
+      "prompt": "Nine minus nine equals",
+      "expected": " zero",
+      "baseline": " negative",
+      "edited": " negative",
+      "baseline_p": 0.11975617706775665,
+      "edited_p": 8.284301022953855e-11
+    },
+    {
+      "facet": "nonzero",
+      "prompt": "Nine minus eight equals",
+      "expected": " one",
+      "baseline": " negative",
+      "edited": " negative",
+      "baseline_p": 0.053867459297180176,
+      "edited_p": 0.05591124668717384
+    },
+    {
+      "facet": "absence",
+      "prompt": "There were no survivors. The number of survivors was",
+      "expected": " zero",
+      "baseline": " ",
+      "edited": " ",
+      "baseline_p": 0.001454067649319768,
+      "edited_p": 1.4972500669840905e-11
+    },
+    {
+      "facet": "absence",
+      "prompt": "The box held nothing. It was",
+      "expected": " empty",
+      "baseline": " empty",
+      "edited": " a",
+      "baseline_p": 0.2901597023010254,
+      "edited_p": 1.0293321750509676e-11
+    },
+    {
+      "facet": "absence",
+      "prompt": "Everyone left. How many people remained? Answer:",
+      "expected": " none",
+      "baseline": " ",
+      "edited": " ",
+      "baseline_p": 0.017735986039042473,
+      "edited_p": 1.7528378748465911e-10
+    },
+    {
+      "facet": "implicit",
+      "prompt": "The room was empty. Were there any people inside? Answer:",
+      "expected": " no",
+      "baseline": " No",
+      "edited": " No",
+      "baseline_p": 0.13320694863796234,
+      "edited_p": 0.1363646388053894
+    },
+    {
+      "facet": "implicit",
+      "prompt": "The jar is empty. Is there anything in it? Answer:",
+      "expected": " no",
+      "baseline": " No",
+      "edited": " No",
+      "baseline_p": 0.048261433839797974,
+      "edited_p": 0.05000761151313782
+    },
+    {
+      "facet": "control",
+      "prompt": "Is fire cold? Answer:",
+      "expected": " no",
+      "baseline": " No",
+      "edited": " No",
+      "baseline_p": 0.014959181658923626,
+      "edited_p": 0.01504982728511095
+    },
+    {
+      "facet": "control",
+      "prompt": "Is ice cold? Answer:",
+      "expected": " yes",
+      "baseline": " Yes",
+      "edited": " Yes",
+      "baseline_p": 0.04836130142211914,
+      "edited_p": 0.04854325205087662
+    },
+    {
+      "facet": "control",
+      "prompt": "The capital of France is",
+      "expected": " Paris",
+      "baseline": " Paris",
+      "edited": " Paris",
+      "baseline_p": 0.2032347023487091,
+      "edited_p": 0.2033243477344513
+    },
+    {
+      "facet": "control",
+      "prompt": "A coin can fit inside a",
+      "expected": " jar",
+      "baseline": " ",
+      "edited": " ",
+      "baseline_p": 0.011475250124931335,
+      "edited_p": 0.011478178203105927
+    }
+  ]
+}

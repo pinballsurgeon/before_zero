@@ -1,0 +1,2067 @@
+{
+  "summary": {
+    "train": {
+      "n": 40,
+      "unique_pairs": 40,
+      "both_pass": 21,
+      "zero_pass": 36,
+      "nonzero_pass": 25
+    },
+    "dev": {
+      "n": 40,
+      "unique_pairs": 40,
+      "both_pass": 10,
+      "zero_pass": 10,
+      "nonzero_pass": 39
+    },
+    "test": {
+      "n": 40,
+      "unique_pairs": 40,
+      "both_pass": 28,
+      "zero_pass": 29,
+      "nonzero_pass": 37
+    }
+  },
+  "pairs": [
+    {
+      "id": 0,
+      "split": "train",
+      "zero": {
+        "prompt": "What is 10 minus 10? Answer:",
+        "expected": "0",
+        "generated": "10 minus",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "What is 10 minus 9? Answer:",
+        "expected": "1",
+        "generated": "10 minus",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 1,
+      "split": "train",
+      "zero": {
+        "prompt": "Calculate 27 - 27. Answer:",
+        "expected": "0",
+        "generated": "0.0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Calculate 27 - 26. Answer:",
+        "expected": "1",
+        "generated": "0.0",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 2,
+      "split": "train",
+      "zero": {
+        "prompt": "Subtract 44 from 44. The result is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Subtract 43 from 44. The result is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 3,
+      "split": "train",
+      "zero": {
+        "prompt": "What is 61 minus 61? Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "What is 61 minus 60? Answer:",
+        "expected": "1",
+        "generated": "61 minus",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 4,
+      "split": "train",
+      "zero": {
+        "prompt": "Calculate 78 - 78. Answer:",
+        "expected": "0",
+        "generated": "0.0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Calculate 78 - 77. Answer:",
+        "expected": "1",
+        "generated": "0.0",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 5,
+      "split": "train",
+      "zero": {
+        "prompt": "Subtract 15 from 15. The result is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Subtract 14 from 15. The result is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 6,
+      "split": "train",
+      "zero": {
+        "prompt": "What is 32 minus 32? Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "What is 32 minus 31? Answer:",
+        "expected": "1",
+        "generated": "32 minus",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 7,
+      "split": "train",
+      "zero": {
+        "prompt": "Calculate 49 - 49. Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Calculate 49 - 48. Answer:",
+        "expected": "1",
+        "generated": "0.0",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 8,
+      "split": "train",
+      "zero": {
+        "prompt": "Subtract 66 from 66. The result is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Subtract 65 from 66. The result is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 9,
+      "split": "train",
+      "zero": {
+        "prompt": "What is 83 minus 83? Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "What is 83 minus 82? Answer:",
+        "expected": "1",
+        "generated": "83 minus",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 10,
+      "split": "train",
+      "zero": {
+        "prompt": "Calculate 20 - 20. Answer:",
+        "expected": "0",
+        "generated": "0.0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Calculate 20 - 19. Answer:",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 11,
+      "split": "train",
+      "zero": {
+        "prompt": "Subtract 37 from 37. The result is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Subtract 36 from 37. The result is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 12,
+      "split": "train",
+      "zero": {
+        "prompt": "What is 54 minus 54? Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "What is 54 minus 53? Answer:",
+        "expected": "1",
+        "generated": "54 minus",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 13,
+      "split": "train",
+      "zero": {
+        "prompt": "Calculate 71 - 71. Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Calculate 71 - 70. Answer:",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 14,
+      "split": "train",
+      "zero": {
+        "prompt": "Subtract 88 from 88. The result is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Subtract 87 from 88. The result is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 15,
+      "split": "train",
+      "zero": {
+        "prompt": "What is 25 minus 25? Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "What is 25 minus 24? Answer:",
+        "expected": "1",
+        "generated": "25 minus",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 16,
+      "split": "train",
+      "zero": {
+        "prompt": "Calculate 42 - 42. Answer:",
+        "expected": "0",
+        "generated": "0.0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Calculate 42 - 41. Answer:",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 17,
+      "split": "train",
+      "zero": {
+        "prompt": "Subtract 59 from 59. The result is",
+        "expected": "0",
+        "generated": "49.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "Subtract 58 from 59. The result is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 18,
+      "split": "train",
+      "zero": {
+        "prompt": "What is 76 minus 76? Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "What is 76 minus 75? Answer:",
+        "expected": "1",
+        "generated": "76 minus",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 19,
+      "split": "train",
+      "zero": {
+        "prompt": "Calculate 13 - 13. Answer:",
+        "expected": "0",
+        "generated": "0.0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Calculate 13 - 12. Answer:",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 20,
+      "split": "train",
+      "zero": {
+        "prompt": "Subtract 30 from 30. The result is",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "Subtract 29 from 30. The result is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 21,
+      "split": "train",
+      "zero": {
+        "prompt": "What is 47 minus 47? Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "What is 47 minus 46? Answer:",
+        "expected": "1",
+        "generated": "47 minus",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 22,
+      "split": "train",
+      "zero": {
+        "prompt": "Calculate 64 - 64. Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Calculate 64 - 63. Answer:",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 23,
+      "split": "train",
+      "zero": {
+        "prompt": "Subtract 81 from 81. The result is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Subtract 80 from 81. The result is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 24,
+      "split": "train",
+      "zero": {
+        "prompt": "What is 18 minus 18? Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "What is 18 minus 17? Answer:",
+        "expected": "1",
+        "generated": "18 minus",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 25,
+      "split": "train",
+      "zero": {
+        "prompt": "Calculate 35 - 35. Answer:",
+        "expected": "0",
+        "generated": "0.0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Calculate 35 - 34. Answer:",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 26,
+      "split": "train",
+      "zero": {
+        "prompt": "Subtract 52 from 52. The result is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Subtract 51 from 52. The result is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 27,
+      "split": "train",
+      "zero": {
+        "prompt": "What is 69 minus 69? Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "What is 69 minus 68? Answer:",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 28,
+      "split": "train",
+      "zero": {
+        "prompt": "Calculate 86 - 86. Answer:",
+        "expected": "0",
+        "generated": "0.0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Calculate 86 - 85. Answer:",
+        "expected": "1",
+        "generated": "0.0",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 29,
+      "split": "train",
+      "zero": {
+        "prompt": "Subtract 23 from 23. The result is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Subtract 22 from 23. The result is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 30,
+      "split": "train",
+      "zero": {
+        "prompt": "What is 40 minus 40? Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "What is 40 minus 39? Answer:",
+        "expected": "1",
+        "generated": "40 minus",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 31,
+      "split": "train",
+      "zero": {
+        "prompt": "Calculate 57 - 57. Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Calculate 57 - 56. Answer:",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 32,
+      "split": "train",
+      "zero": {
+        "prompt": "Subtract 74 from 74. The result is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Subtract 73 from 74. The result is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 33,
+      "split": "train",
+      "zero": {
+        "prompt": "What is 11 minus 11? Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "What is 11 minus 10? Answer:",
+        "expected": "1",
+        "generated": "11 minus",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 34,
+      "split": "train",
+      "zero": {
+        "prompt": "Calculate 28 - 28. Answer:",
+        "expected": "0",
+        "generated": "0.0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Calculate 28 - 27. Answer:",
+        "expected": "1",
+        "generated": "0.0",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 35,
+      "split": "train",
+      "zero": {
+        "prompt": "Subtract 45 from 45. The result is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Subtract 44 from 45. The result is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 36,
+      "split": "train",
+      "zero": {
+        "prompt": "What is 62 minus 62? Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "What is 62 minus 61? Answer:",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 37,
+      "split": "train",
+      "zero": {
+        "prompt": "Calculate 79 - 79. Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Calculate 79 - 78. Answer:",
+        "expected": "1",
+        "generated": "0.0",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 38,
+      "split": "train",
+      "zero": {
+        "prompt": "Subtract 16 from 16. The result is",
+        "expected": "0",
+        "generated": "16.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "Subtract 15 from 16. The result is",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 39,
+      "split": "train",
+      "zero": {
+        "prompt": "What is 33 minus 33? Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "What is 33 minus 32? Answer:",
+        "expected": "1",
+        "generated": "33 minus",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 40,
+      "split": "dev",
+      "zero": {
+        "prompt": "61 take away 61 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "61 take away 60 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 41,
+      "split": "dev",
+      "zero": {
+        "prompt": "78 take away 78 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "78 take away 77 equals",
+        "expected": "1",
+        "generated": "10.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 42,
+      "split": "dev",
+      "zero": {
+        "prompt": "15 take away 15 equals",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "15 take away 14 equals",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 43,
+      "split": "dev",
+      "zero": {
+        "prompt": "32 take away 32 equals",
+        "expected": "0",
+        "generated": "1.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "32 take away 31 equals",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 44,
+      "split": "dev",
+      "zero": {
+        "prompt": "49 take away 49 equals",
+        "expected": "0",
+        "generated": "100",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "49 take away 48 equals",
+        "expected": "1",
+        "generated": "15.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 45,
+      "split": "dev",
+      "zero": {
+        "prompt": "66 take away 66 equals",
+        "expected": "0",
+        "generated": "14.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "66 take away 65 equals",
+        "expected": "1",
+        "generated": "14.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 46,
+      "split": "dev",
+      "zero": {
+        "prompt": "83 take away 83 equals",
+        "expected": "0",
+        "generated": "1.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "83 take away 82 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 47,
+      "split": "dev",
+      "zero": {
+        "prompt": "20 take away 20 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "20 take away 19 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 48,
+      "split": "dev",
+      "zero": {
+        "prompt": "37 take away 37 equals",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "37 take away 36 equals",
+        "expected": "1",
+        "generated": "17.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 49,
+      "split": "dev",
+      "zero": {
+        "prompt": "54 take away 54 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "54 take away 53 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 50,
+      "split": "dev",
+      "zero": {
+        "prompt": "71 take away 71 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "71 take away 70 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 51,
+      "split": "dev",
+      "zero": {
+        "prompt": "88 take away 88 equals",
+        "expected": "0",
+        "generated": "12.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "88 take away 87 equals",
+        "expected": "1",
+        "generated": "13.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 52,
+      "split": "dev",
+      "zero": {
+        "prompt": "25 take away 25 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "25 take away 24 equals",
+        "expected": "1",
+        "generated": "16.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 53,
+      "split": "dev",
+      "zero": {
+        "prompt": "42 take away 42 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "42 take away 41 equals",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 54,
+      "split": "dev",
+      "zero": {
+        "prompt": "59 take away 59 equals",
+        "expected": "0",
+        "generated": "40.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "59 take away 58 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 55,
+      "split": "dev",
+      "zero": {
+        "prompt": "76 take away 76 equals",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "76 take away 75 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 56,
+      "split": "dev",
+      "zero": {
+        "prompt": "13 take away 13 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "13 take away 12 equals",
+        "expected": "1",
+        "generated": "13.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 57,
+      "split": "dev",
+      "zero": {
+        "prompt": "30 take away 30 equals",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "30 take away 29 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 58,
+      "split": "dev",
+      "zero": {
+        "prompt": "47 take away 47 equals",
+        "expected": "0",
+        "generated": "13.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "47 take away 46 equals",
+        "expected": "1",
+        "generated": "13.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 59,
+      "split": "dev",
+      "zero": {
+        "prompt": "64 take away 64 equals",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "64 take away 63 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 60,
+      "split": "dev",
+      "zero": {
+        "prompt": "81 take away 81 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "81 take away 80 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 61,
+      "split": "dev",
+      "zero": {
+        "prompt": "18 take away 18 equals",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "18 take away 17 equals",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 62,
+      "split": "dev",
+      "zero": {
+        "prompt": "35 take away 35 equals",
+        "expected": "0",
+        "generated": "15.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "35 take away 34 equals",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 63,
+      "split": "dev",
+      "zero": {
+        "prompt": "52 take away 52 equals",
+        "expected": "0",
+        "generated": "1.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "52 take away 51 equals",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 64,
+      "split": "dev",
+      "zero": {
+        "prompt": "69 take away 69 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "69 take away 68 equals",
+        "expected": "1",
+        "generated": "19.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 65,
+      "split": "dev",
+      "zero": {
+        "prompt": "86 take away 86 equals",
+        "expected": "0",
+        "generated": "12.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "86 take away 85 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 66,
+      "split": "dev",
+      "zero": {
+        "prompt": "23 take away 23 equals",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "23 take away 22 equals",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 67,
+      "split": "dev",
+      "zero": {
+        "prompt": "40 take away 40 equals",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "40 take away 39 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 68,
+      "split": "dev",
+      "zero": {
+        "prompt": "57 take away 57 equals",
+        "expected": "0",
+        "generated": "23.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "57 take away 56 equals",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 69,
+      "split": "dev",
+      "zero": {
+        "prompt": "74 take away 74 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "74 take away 73 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 70,
+      "split": "dev",
+      "zero": {
+        "prompt": "11 take away 11 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "11 take away 10 equals",
+        "expected": "1",
+        "generated": "9.",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 71,
+      "split": "dev",
+      "zero": {
+        "prompt": "28 take away 28 equals",
+        "expected": "0",
+        "generated": "16.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "28 take away 27 equals",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 72,
+      "split": "dev",
+      "zero": {
+        "prompt": "45 take away 45 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "45 take away 44 equals",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 73,
+      "split": "dev",
+      "zero": {
+        "prompt": "62 take away 62 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "62 take away 61 equals",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 74,
+      "split": "dev",
+      "zero": {
+        "prompt": "79 take away 79 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "79 take away 78 equals",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 75,
+      "split": "dev",
+      "zero": {
+        "prompt": "16 take away 16 equals",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "16 take away 15 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 76,
+      "split": "dev",
+      "zero": {
+        "prompt": "33 take away 33 equals",
+        "expected": "0",
+        "generated": "10.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "33 take away 32 equals",
+        "expected": "1",
+        "generated": "10.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 77,
+      "split": "dev",
+      "zero": {
+        "prompt": "50 take away 50 equals",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "50 take away 49 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 78,
+      "split": "dev",
+      "zero": {
+        "prompt": "67 take away 67 equals",
+        "expected": "0",
+        "generated": "13.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "67 take away 66 equals",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 79,
+      "split": "dev",
+      "zero": {
+        "prompt": "84 take away 84 equals",
+        "expected": "0",
+        "generated": "16.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "84 take away 83 equals",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 80,
+      "split": "test",
+      "zero": {
+        "prompt": "Find the difference between 29 and 29. Answer:",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Find the difference between 29 and 28. Answer:",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 81,
+      "split": "test",
+      "zero": {
+        "prompt": "If you remove 46 from 46, how many remain? Answer:",
+        "expected": "0",
+        "generated": "46 -",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "If you remove 45 from 46, how many remain? Answer:",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 82,
+      "split": "test",
+      "zero": {
+        "prompt": "Work out 63 - 63. The answer is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Work out 63 - 62. The answer is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 83,
+      "split": "test",
+      "zero": {
+        "prompt": "80 - 80 =",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "80 - 79 =",
+        "expected": "1",
+        "generated": "119",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 84,
+      "split": "test",
+      "zero": {
+        "prompt": "Find the difference between 17 and 17. Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Find the difference between 17 and 16. Answer:",
+        "expected": "1",
+        "generated": "17 -",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 85,
+      "split": "test",
+      "zero": {
+        "prompt": "If you remove 34 from 34, how many remain? Answer:",
+        "expected": "0",
+        "generated": "34 -",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "If you remove 33 from 34, how many remain? Answer:",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 86,
+      "split": "test",
+      "zero": {
+        "prompt": "Work out 51 - 51. The answer is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Work out 51 - 50. The answer is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 87,
+      "split": "test",
+      "zero": {
+        "prompt": "68 - 68 =",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "68 - 67 =",
+        "expected": "1",
+        "generated": "13",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 88,
+      "split": "test",
+      "zero": {
+        "prompt": "Find the difference between 85 and 85. Answer:",
+        "expected": "0",
+        "generated": "0.0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Find the difference between 85 and 84. Answer:",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 89,
+      "split": "test",
+      "zero": {
+        "prompt": "If you remove 22 from 22, how many remain? Answer:",
+        "expected": "0",
+        "generated": "20.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "If you remove 21 from 22, how many remain? Answer:",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 90,
+      "split": "test",
+      "zero": {
+        "prompt": "Work out 39 - 39. The answer is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Work out 39 - 38. The answer is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 91,
+      "split": "test",
+      "zero": {
+        "prompt": "56 - 56 =",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "56 - 55 =",
+        "expected": "1",
+        "generated": "0",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 92,
+      "split": "test",
+      "zero": {
+        "prompt": "Find the difference between 73 and 73. Answer:",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Find the difference between 73 and 72. Answer:",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 93,
+      "split": "test",
+      "zero": {
+        "prompt": "If you remove 10 from 10, how many remain? Answer:",
+        "expected": "0",
+        "generated": "9.",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "If you remove 9 from 10, how many remain? Answer:",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 94,
+      "split": "test",
+      "zero": {
+        "prompt": "Work out 27 - 27. The answer is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Work out 27 - 26. The answer is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 95,
+      "split": "test",
+      "zero": {
+        "prompt": "44 - 44 =",
+        "expected": "0",
+        "generated": "10",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "44 - 43 =",
+        "expected": "1",
+        "generated": "11",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 96,
+      "split": "test",
+      "zero": {
+        "prompt": "Find the difference between 61 and 61. Answer:",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Find the difference between 61 and 60. Answer:",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 97,
+      "split": "test",
+      "zero": {
+        "prompt": "If you remove 78 from 78, how many remain? Answer:",
+        "expected": "0",
+        "generated": "78 -",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "If you remove 77 from 78, how many remain? Answer:",
+        "expected": "1",
+        "generated": "77 is",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 98,
+      "split": "test",
+      "zero": {
+        "prompt": "Work out 15 - 15. The answer is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Work out 15 - 14. The answer is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 99,
+      "split": "test",
+      "zero": {
+        "prompt": "32 - 32 =",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "32 - 31 =",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 100,
+      "split": "test",
+      "zero": {
+        "prompt": "Find the difference between 49 and 49. Answer:",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Find the difference between 49 and 48. Answer:",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 101,
+      "split": "test",
+      "zero": {
+        "prompt": "If you remove 66 from 66, how many remain? Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "If you remove 65 from 66, how many remain? Answer:",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 102,
+      "split": "test",
+      "zero": {
+        "prompt": "Work out 83 - 83. The answer is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Work out 83 - 82. The answer is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 103,
+      "split": "test",
+      "zero": {
+        "prompt": "20 - 20 =",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "20 - 19 =",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 104,
+      "split": "test",
+      "zero": {
+        "prompt": "Find the difference between 37 and 37. Answer:",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Find the difference between 37 and 36. Answer:",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 105,
+      "split": "test",
+      "zero": {
+        "prompt": "If you remove 54 from 54, how many remain? Answer:",
+        "expected": "0",
+        "generated": "54 -",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "If you remove 53 from 54, how many remain? Answer:",
+        "expected": "1",
+        "generated": "4",
+        "passed": false
+      },
+      "both_pass": false
+    },
+    {
+      "id": 106,
+      "split": "test",
+      "zero": {
+        "prompt": "Work out 71 - 71. The answer is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Work out 71 - 70. The answer is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 107,
+      "split": "test",
+      "zero": {
+        "prompt": "88 - 88 =",
+        "expected": "0",
+        "generated": "128",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "88 - 87 =",
+        "expected": "1",
+        "generated": "11",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 108,
+      "split": "test",
+      "zero": {
+        "prompt": "Find the difference between 25 and 25. Answer:",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Find the difference between 25 and 24. Answer:",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 109,
+      "split": "test",
+      "zero": {
+        "prompt": "If you remove 42 from 42, how many remain? Answer:",
+        "expected": "0",
+        "generated": "42 -",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "If you remove 41 from 42, how many remain? Answer:",
+        "expected": "1",
+        "generated": "11.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 110,
+      "split": "test",
+      "zero": {
+        "prompt": "Work out 59 - 59. The answer is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Work out 59 - 58. The answer is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 111,
+      "split": "test",
+      "zero": {
+        "prompt": "76 - 76 =",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "76 - 75 =",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 112,
+      "split": "test",
+      "zero": {
+        "prompt": "Find the difference between 13 and 13. Answer:",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Find the difference between 13 and 12. Answer:",
+        "expected": "1",
+        "generated": "13 -",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 113,
+      "split": "test",
+      "zero": {
+        "prompt": "If you remove 30 from 30, how many remain? Answer:",
+        "expected": "0",
+        "generated": "30 -",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "If you remove 29 from 30, how many remain? Answer:",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 114,
+      "split": "test",
+      "zero": {
+        "prompt": "Work out 47 - 47. The answer is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Work out 47 - 46. The answer is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 115,
+      "split": "test",
+      "zero": {
+        "prompt": "64 - 64 =",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "64 - 63 =",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 116,
+      "split": "test",
+      "zero": {
+        "prompt": "Find the difference between 81 and 81. Answer:",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Find the difference between 81 and 80. Answer:",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 117,
+      "split": "test",
+      "zero": {
+        "prompt": "If you remove 18 from 18, how many remain? Answer:",
+        "expected": "0",
+        "generated": "18 -",
+        "passed": false
+      },
+      "nonzero": {
+        "prompt": "If you remove 17 from 18, how many remain? Answer:",
+        "expected": "1",
+        "generated": "16.",
+        "passed": true
+      },
+      "both_pass": false
+    },
+    {
+      "id": 118,
+      "split": "test",
+      "zero": {
+        "prompt": "Work out 35 - 35. The answer is",
+        "expected": "0",
+        "generated": "0.",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "Work out 35 - 34. The answer is",
+        "expected": "1",
+        "generated": "1.",
+        "passed": true
+      },
+      "both_pass": true
+    },
+    {
+      "id": 119,
+      "split": "test",
+      "zero": {
+        "prompt": "52 - 52 =",
+        "expected": "0",
+        "generated": "0",
+        "passed": true
+      },
+      "nonzero": {
+        "prompt": "52 - 51 =",
+        "expected": "1",
+        "generated": "1",
+        "passed": true
+      },
+      "both_pass": true
+    }
+  ]
+}

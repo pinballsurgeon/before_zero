@@ -1,0 +1,70 @@
+{
+  "original_test": {
+    "two_choice": {
+      "target": [
+        27,
+        28
+      ],
+      "protected": [
+        3,
+        60
+      ]
+    },
+    "greedy": {
+      "target": [
+        27,
+        28
+      ],
+      "protected": [
+        15,
+        58
+      ]
+    }
+  },
+  "fresh_confirmation": {
+    "two_choice": {
+      "original": {
+        "target": [
+          13,
+          13
+        ],
+        "protected": [
+          0,
+          46
+        ]
+      },
+      "guarded": {
+        "target": [
+          13,
+          13
+        ],
+        "protected": [
+          0,
+          46
+        ]
+      }
+    },
+    "greedy": {
+      "original": {
+        "target": [
+          12,
+          12
+        ],
+        "protected": [
+          6,
+          32
+        ]
+      },
+      "guarded": {
+        "target": [
+          12,
+          12
+        ],
+        "protected": [
+          1,
+          32
+        ]
+      }
+    }
+  }
+}

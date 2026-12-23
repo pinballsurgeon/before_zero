@@ -1,0 +1,411 @@
+{
+  "snapshot_max_error": 1.1920928955078125e-05,
+  "trials": [
+    {
+      "dose": 0.25,
+      "weight_norm": 0.05827198922634125,
+      "ridge": 0.03,
+      "control_weight": 4,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target"
+      ],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.020550105340626776
+    },
+    {
+      "dose": 0.5,
+      "weight_norm": 0.1165439784526825,
+      "ridge": 0.03,
+      "control_weight": 4,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-082-target"
+      ],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.04109542467156235
+    },
+    {
+      "dose": 0.75,
+      "weight_norm": 0.17481596767902374,
+      "ridge": 0.03,
+      "control_weight": 4,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-082-target"
+      ],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.061636368230897555
+    },
+    {
+      "dose": 1.0,
+      "weight_norm": 0.233087956905365,
+      "ridge": 0.03,
+      "control_weight": 4,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-082-target"
+      ],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.08217272557774369
+    },
+    {
+      "dose": 1.5,
+      "weight_norm": 0.3496319353580475,
+      "ridge": 0.03,
+      "control_weight": 4,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-025-target",
+        "v7-082-target"
+      ],
+      "lost_controls": [
+        "new-zero_operand-06-target",
+        "new-absence-any-07-control"
+      ],
+      "mean_control_margin_drift": 0.12323209308848089
+    },
+    {
+      "dose": 2.0,
+      "weight_norm": 0.46617591381073,
+      "ridge": 0.03,
+      "control_weight": 4,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-025-target",
+        "v7-079-target",
+        "v7-082-target",
+        "new-subtraction_fresh-02-target"
+      ],
+      "lost_controls": [
+        "new-zero_operand-00-control",
+        "new-zero_operand-06-target",
+        "new-absence-any-07-control"
+      ],
+      "mean_control_margin_drift": 0.1642737549786665
+    },
+    {
+      "dose": 3.0,
+      "weight_norm": 0.699263870716095,
+      "ridge": 0.03,
+      "control_weight": 4,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-025-target",
+        "v7-079-target",
+        "v7-082-target",
+        "v7-115-target",
+        "new-subtraction_fresh-01-target",
+        "new-subtraction_fresh-02-target"
+      ],
+      "lost_controls": [
+        "v7-049-control",
+        "new-zero_operand-00-control",
+        "new-zero_operand-06-target",
+        "new-zero_operand-07-target",
+        "new-absence-any-07-control"
+      ],
+      "mean_control_margin_drift": 0.246303740204597
+    },
+    {
+      "dose": 0.25,
+      "weight_norm": 0.038651660084724426,
+      "ridge": 0.03,
+      "control_weight": 25,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.013829833694866725
+    },
+    {
+      "dose": 0.5,
+      "weight_norm": 0.07730332016944885,
+      "ridge": 0.03,
+      "control_weight": 25,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target"
+      ],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.027657100740744144
+    },
+    {
+      "dose": 0.75,
+      "weight_norm": 0.11595498025417328,
+      "ridge": 0.03,
+      "control_weight": 25,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-082-target"
+      ],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.041481438948183645
+    },
+    {
+      "dose": 1.0,
+      "weight_norm": 0.1546066403388977,
+      "ridge": 0.03,
+      "control_weight": 25,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-082-target"
+      ],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.05530325368959076
+    },
+    {
+      "dose": 1.5,
+      "weight_norm": 0.23190996050834656,
+      "ridge": 0.03,
+      "control_weight": 25,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-082-target"
+      ],
+      "lost_controls": [
+        "new-absence-any-07-control"
+      ],
+      "mean_control_margin_drift": 0.08293832960177441
+    },
+    {
+      "dose": 2.0,
+      "weight_norm": 0.3092132806777954,
+      "ridge": 0.03,
+      "control_weight": 25,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-082-target"
+      ],
+      "lost_controls": [
+        "new-absence-any-07-control"
+      ],
+      "mean_control_margin_drift": 0.11056286279036075
+    },
+    {
+      "dose": 3.0,
+      "weight_norm": 0.4638199210166931,
+      "ridge": 0.03,
+      "control_weight": 25,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-025-target",
+        "v7-082-target",
+        "new-subtraction_fresh-02-target"
+      ],
+      "lost_controls": [
+        "new-zero_operand-00-control",
+        "new-zero_operand-06-target",
+        "new-absence-any-07-control"
+      ],
+      "mean_control_margin_drift": 0.16578027149852442
+    },
+    {
+      "dose": 0.25,
+      "weight_norm": 0.02289196103811264,
+      "ridge": 0.08,
+      "control_weight": 25,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.009830888740870417
+    },
+    {
+      "dose": 0.5,
+      "weight_norm": 0.04578392207622528,
+      "ridge": 0.08,
+      "control_weight": 25,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target"
+      ],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.019660183665703754
+    },
+    {
+      "dose": 0.75,
+      "weight_norm": 0.06867588311433792,
+      "ridge": 0.08,
+      "control_weight": 25,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target"
+      ],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.02948776039541984
+    },
+    {
+      "dose": 1.0,
+      "weight_norm": 0.09156784415245056,
+      "ridge": 0.08,
+      "control_weight": 25,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-082-target"
+      ],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.03931380534658627
+    },
+    {
+      "dose": 1.5,
+      "weight_norm": 0.13735176622867584,
+      "ridge": 0.08,
+      "control_weight": 25,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-082-target"
+      ],
+      "lost_controls": [
+        "new-absence-any-07-control"
+      ],
+      "mean_control_margin_drift": 0.05896152647174135
+    },
+    {
+      "dose": 2.0,
+      "weight_norm": 0.18313568830490112,
+      "ridge": 0.08,
+      "control_weight": 25,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-082-target"
+      ],
+      "lost_controls": [
+        "new-absence-any-07-control"
+      ],
+      "mean_control_margin_drift": 0.07860338627075662
+    },
+    {
+      "dose": 3.0,
+      "weight_norm": 0.2747035324573517,
+      "ridge": 0.08,
+      "control_weight": 25,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-082-target"
+      ],
+      "lost_controls": [
+        "new-absence-any-07-control"
+      ],
+      "mean_control_margin_drift": 0.11787008144417588
+    },
+    {
+      "dose": 0.25,
+      "weight_norm": 0.00819452852010727,
+      "ridge": 0.08,
+      "control_weight": 100,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.0035105347633361816
+    },
+    {
+      "dose": 0.5,
+      "weight_norm": 0.01638905704021454,
+      "ridge": 0.08,
+      "control_weight": 100,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.007019992081486449
+    },
+    {
+      "dose": 0.75,
+      "weight_norm": 0.024583585560321808,
+      "ridge": 0.08,
+      "control_weight": 100,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.01052926480770111
+    },
+    {
+      "dose": 1.0,
+      "weight_norm": 0.03277811408042908,
+      "ridge": 0.08,
+      "control_weight": 100,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.014038103575609168
+    },
+    {
+      "dose": 1.5,
+      "weight_norm": 0.049167171120643616,
+      "ridge": 0.08,
+      "control_weight": 100,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target"
+      ],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.02105604750769479
+    },
+    {
+      "dose": 2.0,
+      "weight_norm": 0.06555622816085815,
+      "ridge": 0.08,
+      "control_weight": 100,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target"
+      ],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.02807304810504524
+    },
+    {
+      "dose": 3.0,
+      "weight_norm": 0.09833434224128723,
+      "ridge": 0.08,
+      "control_weight": 100,
+      "target_n": 45,
+      "control_n": 98,
+      "lost_targets": [
+        "v7-001-target",
+        "v7-082-target"
+      ],
+      "lost_controls": [],
+      "mean_control_margin_drift": 0.04210449816012869
+    }
+  ]
+}

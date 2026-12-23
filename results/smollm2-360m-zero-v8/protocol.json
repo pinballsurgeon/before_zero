@@ -1,0 +1,42 @@
+{
+  "control_gate": "zero validation control losses",
+  "target": "baseline-correct subtraction, fresh subtraction and story",
+  "ordering": [
+    "most target losses",
+    "least control margin drift",
+    "least dose"
+  ],
+  "placements": [
+    [
+      7
+    ],
+    [
+      15
+    ],
+    [
+      23
+    ],
+    [
+      29
+    ],
+    [
+      7,
+      15,
+      23,
+      29
+    ]
+  ],
+  "budgets": [
+    0.2,
+    0.65,
+    2.0
+  ],
+  "first_fit": {
+    "ridge": 0.03,
+    "control_weight": 4
+  },
+  "feedback_fit": {
+    "ridge": 0.08,
+    "control_weight": 25
+  }
+}

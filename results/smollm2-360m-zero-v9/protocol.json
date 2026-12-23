@@ -1,0 +1,1 @@
+{"selection": "maximize validation target losses subject to <= 5% baseline-correct protected losses, then minimize control drift", "steps": [0, 5, 15, 35, 70, 120], "doses": [0.5, 1.0, 1.5, 2.0], "penalties": [0.1, 1.0, 8.0], "layer": 31, "eligibility": "forced-choice correct at baseline", "heldout": "disjoint subtraction templates and three-digit minuends"}
