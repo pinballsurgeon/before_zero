@@ -2,7 +2,7 @@
 
 The GitHub repository is the source for code, the paper, prompts, figures, raw evaluations, and local patch manifests. [Before Zero 1.0](https://huggingface.co/polartown/before_zero_1.0) publishes the contents of [huggingface](../huggingface/) as one model repository. The verified snapshot is [867a303](https://huggingface.co/polartown/before_zero_1.0/tree/867a303767c29192e8010fe4bb6d304943a340c9). Both variants use the base revision in their manifests. The upload bundle should retain the directory names `original` and `guarded`.
 
-For a paper revision, cite the Git commit containing the record and the pinned Hub revision above. Cite the upstream SmolLM2 model card and paper separately. A future archival deposit can link those revisions and include the recorded evaluation tree.
+For a paper revision, cite the Git commit containing the record and the pinned Hub revision above. Cite the upstream SmolLM2 model card and paper separately. The paper is archived at [Zenodo](https://doi.org/10.5281/zenodo.25550384).
 
 ## Local release validation
 

@@ -8,3 +8,12 @@ version: 1.0.0
 url: https://huggingface.co/polartown/before_zero_1.0/tree/867a303767c29192e8010fe4bb6d304943a340c9
 repository-code: https://github.com/pinballsurgeon/before_zero
 license: Apache-2.0
+preferred-citation:
+  type: report
+  authors:
+    - family-names: Ehlers
+      given-names: Dan
+  title: "Before Zero - removing fundamental concepts from LLM weigths"
+  date-published: 2026-12-23
+  doi: 10.5281/zenodo.25550384
+  url: https://zenodo.org/records/25550384

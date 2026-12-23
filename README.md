@@ -2,7 +2,7 @@
 
 A rank-one edit to SmolLM2-360M weakens zero as a subtraction result. The original and guarded factors target the final MLP down projection. The repository includes the inference loader, evaluation records, and figure sources.
 
-[Hugging Face checkpoint](https://huggingface.co/polartown/before_zero_1.0) ? [Pinned checkpoint revision](https://huggingface.co/polartown/before_zero_1.0/tree/867a303767c29192e8010fe4bb6d304943a340c9) ? [Technical report](paper.md)
+[Hugging Face checkpoint](https://huggingface.co/polartown/before_zero_1.0) ? [Pinned checkpoint revision](https://huggingface.co/polartown/before_zero_1.0/tree/867a303767c29192e8010fe4bb6d304943a340c9) ? [Published paper](https://doi.org/10.5281/zenodo.25550384) ? [Illustrated PDF](Before-Zero-1.0.pdf) ? [Technical report](paper.md)
 
 Before Zero 1.0 focuses on zero-result subtraction in SmolLM2-360M. Future concept studies can use the same repository with separate checkpoints, prompt manifests, and evaluations.
 

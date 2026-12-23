@@ -16,6 +16,7 @@ python research/zero_language_probe_v9.py --bridge
 python research/zero_nonnumeric_v9.py
 python research/zero_exploded_atlas_detail.py
 python research/figures.py
+python research/build_paper.py
 ```
 
 In PowerShell set `$env:PROJECT_ZERO_BASE = "C:/path/to/SmolLM2-360M"`. The run order matters. The guard consumes the original factors. The language audits consume the guarded factors. Optimizer replay uses saved activations and compares against six stored snapshots.
